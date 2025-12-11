@@ -1,0 +1,49 @@
+@use '/src/app/variables' as *;
+@use '/src/app/mixins' as *;
+
+@import '/src/app/utils';
+
+.radio {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  border-bottom: 1px solid gray;
+  padding-bottom: 8px;
+
+  &:hover {
+    cursor: pointer;
+  }
+}
+
+.radioSvg {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  @include mobile {
+    display: none;
+  }
+
+  &__mobile {
+    display: none;
+
+    @include mobile {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+  }
+}
+
+.label {
+  @include text;
+  color: black;
+
+  &:hover {
+    cursor: pointer;
+  }
+
+  @include mobile {
+    color: white;
+  }
+}

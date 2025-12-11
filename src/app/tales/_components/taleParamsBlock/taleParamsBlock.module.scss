@@ -1,0 +1,36 @@
+@use '/src/app/variables' as *;
+@use '/src/app/mixins' as *;
+@use '/src/app/functions' as *;
+
+@import '/src/app/utils';
+
+.bullet {
+  fill: #fff;
+
+  &:hover {
+    cursor: pointer;
+  }
+}
+
+.bullet_active {
+  fill: #fa731a;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin: 28px 0;
+  @include tablet {
+    margin: 19px 0 0;
+  }
+}
+.slide {
+  width: 100% !important;
+  display: flex !important;
+  row-gap: 28px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  @include tablet {
+    row-gap: 10px;
+  }
+}

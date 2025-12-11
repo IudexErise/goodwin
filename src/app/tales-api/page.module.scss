@@ -1,0 +1,198 @@
+@use '../../app/variables' as *;
+@use '../../app/mixins' as *;
+@use '../../app/functions' as *;
+@import '../../app/utils';
+
+
+.background {
+  position: relative;
+  z-index: 2;
+}
+
+.cover {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  @include tablet {
+    display: none;
+  }
+  &_mob {
+    display: none;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: -1;
+    width: 100%;
+    height: 100%;
+    @include tablet {
+      display: block;
+    }
+  }
+}
+.ready {
+  text-align: center;
+  @include textSpecialBold;
+  margin-bottom: 20px;
+}
+
+.end {
+  color: #fff;
+  border-radius: 40px;
+  background: $orangeAccent;
+  border: none;
+  display: flex;
+  justify-content:center;
+  align-items: center;
+  padding: 36px;
+  width: 456px;
+  height: 96px;
+  margin: 80px auto 180px;
+
+  @include mobile {
+    padding: 16px;
+    width: 100%;
+    height: 48px;
+    border-radius: 20px;
+    margin: 60px auto 80px;
+  }
+
+  @include textSpecialBold;
+  font-size: Clamp(24px, 5vw, 36px);
+
+  &:hover {
+    background: $orangeAccent;
+    box-shadow: 0px 0px 60px 0px rgba(235, 46, 21, 0.90) inset;
+    cursor: pointer;
+  }
+}
+
+
+.tale {
+  &__wrapper {
+    max-width: 952px;
+    margin: 20px auto 80px;
+    display: flex;
+    flex-direction: column;
+
+    button {
+      align-self: center;
+    }
+
+    @include tablet {
+      max-width: unset;
+      margin: 16px auto 60px;
+    }
+  }
+
+  &__name {
+    @include h1;
+    background: linear-gradient(90.68deg, #CB4609 0%, #CEC78D 100.91%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+  }
+
+  &__character {
+    width: 100%;
+    height: auto;
+    border-radius: 60px;
+    margin-top: 80px;
+    margin-bottom: 36px;
+
+    @include mobile {
+      margin: 16px 0;
+      border-radius: 50px;
+    }
+
+    &_bg {
+      position:absolute;
+      width: 100%;
+      height: 100vw;
+      max-height: 1920px;
+      top: 0;
+      left: 0;
+      right: 0;
+      margin: 0 auto;
+      z-index: -2;
+      opacity: .2;
+      display: block;
+      &::after {
+        position: absolute;
+        width: 100%;
+        height: 65vw;
+        max-height: 1000px;
+        bottom: -25%;
+        content: url('../../../public/cover.png');
+        @include tablet {
+          bottom:calc(40vw - 50%);
+        }
+        @include mobile {
+          bottom:10%;
+        }
+      }
+      & img {
+        position: absolute;
+        width: 100%;
+        height:100%;
+      }
+    }
+  }
+
+  &__synopsis {
+    @include text;
+    font-weight: 700;
+    text-align: center;
+    max-width: 704px;
+    margin: 30px auto;
+
+    @include tablet {
+      max-width: 350px;
+      margin: 20px auto;
+    }
+  }
+
+  &__end {
+    @include h2;
+    background: linear-gradient(90.51deg, #CB4609 0.15%, #CEC78D 35.19%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+  }
+}
+
+.chapter {
+  margin-top: 80px;
+
+  @include tablet {
+    margin-top: 32px;
+  }
+
+  h2 {
+    font-style: normal;
+    font-weight: 700;
+    background: linear-gradient(90.51deg, #CB4609 0.15%, #CEC78D 35.19%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 28px;
+    font-size: rem(48);
+    line-height: 1.2;
+    @include tablet {
+      margin-bottom: 16px;
+      font-size: rem(35)
+    }
+  }
+
+  p {
+    @include textSpecial;
+  }
+}

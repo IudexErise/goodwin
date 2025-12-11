@@ -1,0 +1,176 @@
+@use '/src/app/variables' as *;
+@use '/src/app/mixins' as *;
+
+@import '/src/app/utils';
+
+@keyframes rotation {
+  0% {
+    transform: rotate3d(0, 0, 1, 0deg);
+  }
+  100% {
+    transform: rotate3d(0, 0, 1, 360deg);
+  }
+}
+
+@keyframes levitateBook {
+  0% {
+    transform:rotate(0deg);
+  }
+  50% {
+    transform: rotate(-7deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes levitateBall{
+  0% {
+    transform:rotate(0deg);
+  }
+  50% {
+    transform: rotate(7deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+.goodwin {
+  @include section;
+  
+  &__content {
+    position: relative;
+  }
+  &__title {
+    @include h2;
+    @include mainPageH2;
+  }
+
+  &__text {
+    @include text;
+    margin-top: 36px;
+    @include tablet {
+      margin-top: 16px;
+      text-align: center;
+      & br {
+        display: none;
+      }
+    }
+    &_bold {
+      @include textBold;
+    }
+  }
+
+  &__frame {
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    right: 0;
+    border: 6px solid #FA731A;
+    border-radius: 60px;
+    width: 455px;
+    height: 414px;
+    @include netbook {
+      width: 400px;
+      height: 370px;
+    }
+    @include tablet {
+      position: relative;
+      width: 100%;
+      max-width: 350px;
+      height: 310px;
+      margin: 40px auto 16px;
+    }
+
+    & img {
+      position: absolute;
+    }
+  }
+
+  &__star {
+    animation: rotation 5s normal linear infinite;
+    z-index: 4;
+    &_top {
+      top:-20px;
+      right: 68px;
+    }
+    &_right {
+      right: -20px;
+      bottom: 50px;
+    }
+    &_bottom {
+      left: 120px;
+      bottom:-20px;
+    }
+  }
+
+  &__goodwin {
+    width: 100%;
+    border-radius: inherit;
+    height: auto;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 3;
+    @include tablet {
+      display: none;
+    }
+  }
+  
+  &__book {
+    animation: levitateBook 6s infinite linear;
+    width: 69.5%;
+    height: auto;
+    top: -9px;
+    left: -50px;
+    z-index: 2;
+    @include tablet {
+      display: none;
+    }
+  }
+
+  &__ball {
+    animation: levitateBall 6s infinite linear;
+    right: -50px;
+    z-index: 2;
+    @include tablet {
+      display: none;
+    }
+  }
+
+  &__goodwinMob {
+    display: none;
+    @include tablet {
+      display: block;
+      width: 100%;
+      border-radius: inherit;
+      height: auto;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 3;
+    }
+  }
+
+  &__ballMob {
+    display: none;
+    @include tablet {
+      display: block;
+      animation: levitateBall 6s infinite linear;
+      right: -20px;
+      top: 10px;
+      z-index: 2;
+    }
+  }
+  &__bookMob {
+    display: none;
+    @include tablet {
+      display: block;
+      animation: levitateBook 6s infinite linear;
+      top: 9px;
+      left: -15px;
+      z-index: 2;
+    }
+  }
+}

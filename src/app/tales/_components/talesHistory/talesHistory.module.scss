@@ -1,0 +1,73 @@
+@use '/src/app/variables' as *;
+@use '/src/app/mixins' as *;
+@use '/src/app/functions' as *;
+
+@import '/src/app/utils';
+
+.container {
+  margin-bottom: 120px;
+
+  @include mobile {
+    padding: 0;
+  }
+}
+
+.info {
+  @include text;
+  color: $orange;
+}
+
+.searchBar {
+  margin: 36px 0;
+  display: flex;
+  gap: 39px;
+  align-items: center;
+
+  @include mobile {
+    margin: 20px 0;
+  }
+
+  &__input {
+    width: 580px;
+
+    @include mobile {
+      max-width: 350px;
+    }
+  }
+
+  &__button {
+    width: 208px;
+
+    @include mobile {
+      display: none;
+    }
+  }
+}
+
+.filters {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 60px;
+  flex-wrap: wrap;
+
+  @include mobile {
+    display: none;
+  }
+
+  &__mobile {
+    display: none;
+
+    @include mobile {
+      display: flex;
+      margin-bottom: 10px;
+      justify-content: space-between;
+    }
+  }
+}
+
+.pagination {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 120px;
+}

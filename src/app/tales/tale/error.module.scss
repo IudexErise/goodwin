@@ -1,0 +1,52 @@
+@use '/src/app/variables' as *;
+@use '/src/app/mixins' as *;
+
+@import '/src/app/utils';
+
+.bg {
+  background-image: url('/404Desktop.png');
+  background-size: cover;
+  background-position: center;
+
+  @include mobile {
+    background-image: url('/404Mobile.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: bottom;
+  }
+}
+
+.container {
+  padding-bottom: 80px;
+}
+
+.content {
+  text-align: center;
+
+  > h1 {
+    @include h1;
+    margin-bottom: 410px;
+
+    @include mobile {
+      margin-bottom: 270px;
+    }
+  }
+
+  > div {
+    margin-bottom: 170px;
+  }
+}
+
+.errorText {
+  color: $white;
+  @include textSpecial;
+  margin-bottom: 20px;
+
+  @include mobile {
+    margin-bottom: 20px;
+  }
+}
+
+.link {
+  @include link;
+}

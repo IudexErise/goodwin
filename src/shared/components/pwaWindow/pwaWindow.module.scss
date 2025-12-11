@@ -1,0 +1,41 @@
+@use '/src/app/variables' as *;
+@use '/src/app/mixins' as *;
+@use '/src/app/functions' as *;
+
+@import '/src/app/utils';
+
+.modal {
+  max-width: 952px;
+  width: 100%;
+
+  &__text {
+    @include text;
+    font-size: rem(24);
+    max-width: 702px;
+    margin-bottom: 24px;
+
+    @include mobile {
+      font-size: rem(16);
+      width: 87%;
+      margin-bottom: 16px;
+    }
+    &_first {
+      margin-top: 24px;
+    }
+  }
+  &__subtitle {
+    @include textBold;
+    font-size: rem(24);
+    margin-bottom: 12px;
+
+    @include mobile {
+      font-size: rem(16);
+      margin-bottom: 8px;
+    }
+  }
+
+  &__image {
+    margin-top: -8px;
+    margin-bottom: 16px;
+  }
+}

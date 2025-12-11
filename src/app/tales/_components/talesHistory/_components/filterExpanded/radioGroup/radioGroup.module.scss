@@ -1,0 +1,15 @@
+@use '/src/app/variables' as *;
+@use '/src/app/mixins' as *;
+
+@import '/src/app/utils';
+
+.radios {
+  width: 284px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  @include mobile {
+    width: 100%;
+    max-width: 350px;
+  }
+}

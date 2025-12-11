@@ -1,0 +1,20 @@
+$orangeAccent: radial-gradient(
+    50% 50% at 50% 50%,
+    rgba(250, 254, 38, 0.1) 0%,
+    rgba(27, 3, 174, 0.1) 100%
+  ),
+  #fa731a;
+$blueAccent: linear-gradient(0deg, #2362f5, #2362f5),
+  radial-gradient(
+    50% 50% at 50% 50%,
+    rgba(250, 254, 38, 0.1) 0%,
+    rgba(27, 3, 174, 0.1) 100%
+  );
+$blueGradient: linear-gradient(180deg, #0e0924 0%, #263865 100%);
+$orangeGradient: linear-gradient(180deg, #cb4609 0%, #cec78d 100%);
+$orangeGradientLight: linear-gradient(90.68deg, #cb4609 0%, #cec78d 100.91%);
+$black: #000;
+$white: #ffffff;
+$grey: #838383;
+$childModeBlue: rgba(35, 98, 245, 1);
+$orange: rgba(250, 115, 26, 1);

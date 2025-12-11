@@ -1,0 +1,41 @@
+@use "../../app/variables" as *;
+@use "../../app/mixins" as *;
+
+@import "../../app/utils";
+
+@keyframes show {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.filterContainer {
+  position: relative;
+}
+
+.filterButton {
+  border: 2px solid rgba(255, 255, 255, 1);
+  border-radius: 20px;
+  padding: 10px 18px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+
+  &:hover {
+    cursor: pointer;
+  }
+}
+
+.filterName {
+  @include text;
+}
+
+.expanded {
+  position: absolute;
+  z-index: 2;
+  margin-top: 20px;
+  animation: show 1s 1;
+}

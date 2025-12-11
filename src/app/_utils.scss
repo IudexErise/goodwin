@@ -1,0 +1,50 @@
+.wrapper {
+  position: relative;
+  max-width: 1920px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.bg__stars {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: -1;
+  width: 100%;
+  height: auto;
+  &_desk {
+    display: block;
+    @include mobile {
+      display: none;
+    }
+  }
+  &_mob {
+    display: none;
+    @include mobile {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+  }
+}
+
+.container {
+  width: 1488px;
+  padding-left: 20px;
+  padding-right: 20px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  @include notebook {
+    width: 1270px;
+  }
+  @include netbook {
+    width: 1063px;
+  }
+  @include tablet {
+    width: 808px;
+  }
+  @include mobile {
+    width: 100%;
+  }
+}

@@ -1,0 +1,50 @@
+@use '/src/app/variables' as *;
+@use '/src/app/mixins' as *;
+
+@import '/src/app/utils';
+
+.wrap {
+  display: flex;
+  flex-direction: column;
+}
+
+.input {
+  display: block;
+  outline: none;
+  border: none;
+  border-bottom: 3px solid #fff;
+  @include text;
+  background: transparent;
+  padding-bottom: 16px;
+  width: 100%;
+
+  &:-webkit-autofill,
+  :-webkit-autofill:hover,
+  :-webkit-autofill:focus,
+  :-webkit-autofill:active {
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: #ffffff;
+    transition: background-color 5000s ease-in-out 0s;
+  }
+
+  @include mobile {
+    max-width: 350px;
+  }
+}
+
+.password {
+  display: flex;
+
+  button {
+    margin-left: -32px;
+  }
+}
+
+.label {
+  @include textBold;
+  margin-bottom: 12px;
+
+  @include mobile {
+    margin-bottom: 8px;
+  }
+}

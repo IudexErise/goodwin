@@ -1,0 +1,352 @@
+@use '/src/app/variables' as *;
+@use '/src/app/mixins' as *;
+
+@import '/src/app/utils';
+
+.frame {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 70px;
+  height: 70px;
+  border-radius: 20px;
+  border: 5px solid transparent;
+  position: relative;
+  box-sizing: border-box;
+  background: transparent;
+  background-clip: padding-box;
+
+  &_mob {
+    display: none;
+
+    @include mobile {
+      display: flex;
+      margin-left: 20px;
+    }
+  }
+
+  &_desc {
+    display: flex;
+
+    @include mobile {
+      display: none;
+    }
+  }
+}
+
+.frame:not(:last-of-type) {
+  margin-right: 20px;
+}
+
+.footer {
+  display: flex;
+  padding: 40px 0;
+  position: relative;
+  background: #12112f;
+  z-index: 2;
+  &__logo {
+    display: flex;
+    align-items: center;
+
+    > .beta {
+      margin-left: 6px;
+      @include beta;
+    }
+  }
+
+  @include mobile {
+    padding: 20px 0;
+  }
+
+  &__header {
+    display: flex;
+    justify-content: flex-start;
+
+    @include mobile {
+      justify-content: center;
+    }
+  }
+
+  &__main {
+    display: flex;
+    justify-content: space-between;
+    padding: 28px 0 54px;
+    border-bottom: 1px rgba(255, 255, 255, 0.5) solid;
+
+    @include mobile {
+      flex-direction: column-reverse;
+      padding: 0;
+    }
+  }
+
+  &__pwa {
+    @include mobile {
+      padding: 20px 0;
+      border-bottom: 1px rgba(255, 255, 255, 0.5) solid;
+      text-align: center;
+    }
+
+    & p {
+      @include text;
+
+      font-size: Clamp(16px, 3.5vw, 20px);
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+  }
+
+  &__instructions {
+    margin-bottom: 16px;
+    @include link;
+  }
+
+  &__text {
+    @include text;
+
+    font-size: Clamp(16px, 3.5vw, 24px);
+    margin-bottom: 16px;
+
+    &_bold {
+      @include textBold;
+
+      font-size: Clamp(16px, 3.5vw, 24px);
+      margin-bottom: 16px;
+    }
+
+    @include mobile {
+      & br {
+        display: none;
+      }
+    }
+  }
+
+  &__nav {
+    @include mobile {
+      border-bottom: 1px rgba(255, 255, 255, 0.5) solid;
+      padding: 20px 0;
+      text-align: center;
+    }
+  }
+
+  &__item {
+    & a {
+      @include textBold;
+      font-size: Clamp(16px, 3.5vw, 24px);
+    }
+
+    & a:hover {
+      transition: all 0.2s linear;
+      color: #fa731a;
+    }
+  }
+
+  &__itemDisabled {
+    @include textBold;
+
+    font-size: Clamp(16px, 3.5vw, 24px);
+    color: $grey;
+    margin-bottom: 12px;
+    position: relative;
+
+    &:hover .errorContainer {
+      display: block;
+    }
+  }
+
+  &__documents {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    a {
+      @include link;
+      color: gray;
+
+      @include mobile {
+        text-align: center;
+      }
+    }
+  }
+
+  .errorContainer {
+    display: none;
+    position: absolute;
+    left: -90px;
+    margin-top: 5px;
+
+    .errorMessage {
+      white-space: nowrap;
+
+      img {
+        opacity: 1;
+      }
+
+      div {
+        opacity: 1;
+        background-color: $grey;
+        color: #fff;
+      }
+    }
+
+    @include mobile {
+      left: 50%;
+      right: 50%;
+    }
+  }
+
+  &__item:not(:last-of-type) {
+    margin-bottom: 12px;
+  }
+
+  &__feedback {
+    text-align: right;
+
+    @include mobile {
+      text-align: center;
+      border-bottom: 1px rgba(255, 255, 255, 0.5) solid;
+      padding: 20px 0;
+    }
+  }
+
+  &__email {
+    @include link;
+
+    font-size: Clamp(16px, 3.5vw, 24px);
+    color: #fa731a;
+  }
+
+  &__footer {
+    display: flex;
+    align-items: flex-end;
+    position: relative;
+    padding: 40px 0;
+    justify-content: space-between;
+
+    @include mobile {
+      padding: 20px 0;
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+
+  &__copyright {
+    display: flex;
+
+    @include mobile {
+      order: 1;
+    }
+  }
+
+  &__year {
+    position: absolute;
+    @include text;
+    color: gray;
+    left: 50%;
+    transform: translateX(-50%);
+
+    @include mobile {
+      position: static;
+      order: 3;
+      transform: none;
+      margin-top: 10px;
+    }
+  }
+
+  &__restriction {
+    font-size: 24px;
+    margin-right: 20px;
+
+    @include textBold;
+
+    @include mobile {
+      top: 0;
+      right: 0;
+    }
+
+    &::before {
+      content: '';
+      position: absolute;
+      z-index: 1;
+      top: -5px;
+      left: -5px;
+      right: -5px;
+      bottom: -5px;
+      border-radius: 20px;
+      border: 5px solid transparent;
+      background: #fff border-box;
+      mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+      -webkit-background: #fff border-box;
+      -webkit-mask: linear-gradient(#fff 0 0) padding-box,
+        linear-gradient(#fff 0 0);
+      -webkit-mask-composite: destination-out;
+      mask-composite: exclude;
+    }
+  }
+
+  &__contacts {
+    display: flex;
+
+    @include mobile {
+      margin-bottom: 20px;
+      order: 0;
+    }
+  }
+
+  &__socialmedia {
+    cursor: pointer;
+  }
+
+  &__socialmedia:hover {
+    background: rgba(255, 255, 255, 0.2);
+  }
+
+  &__socialmedia::before {
+    content: '';
+    position: absolute;
+    z-index: 1;
+    top: -5px;
+    left: -5px;
+    right: -5px;
+    bottom: -5px;
+    border-radius: 20px;
+    border: 5px solid transparent;
+    background: linear-gradient(238.09deg, #ffc65c 12.59%, #ec7202 85.24%)
+      border-box;
+    mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+    -webkit-background: llinear-gradient(
+        238.09deg,
+        #ffc65c 12.59%,
+        #ec7202 85.24%
+      )
+      border-box;
+    -webkit-mask: linear-gradient(#fff 0 0) padding-box,
+      linear-gradient(#fff 0 0);
+    -webkit-mask-composite: destination-out;
+    mask-composite: exclude;
+  }
+
+  &__copyright {
+    display: flex;
+    align-items: center;
+    width: 47%;
+
+    @include notebook {
+      width: 49%;
+    }
+
+    @include tablet {
+      width: 54%;
+    }
+
+    @include mobile {
+      width: unset;
+    }
+
+    & p {
+      @include text;
+
+      font-size: clamp(16px, 3.5vw, 24px);
+      opacity: 0.5;
+    }
+  }
+}

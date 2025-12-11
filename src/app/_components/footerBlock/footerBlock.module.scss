@@ -1,0 +1,79 @@
+@use '/src/app/variables' as *;
+@use '/src/app/mixins' as *;
+@use '/src/app/functions' as *;
+@import '/src/app/utils';
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  h2 {
+    @include h1;
+    max-width: 1200px;
+    text-align: center;
+    margin: 120px 0 25px;
+    -webkit-filter: drop-shadow(0px 0px 10px rgba(0, 0, 0, 0.6));
+    filter: drop-shadow(0px 0px 10px rgba(0, 0, 0, 0.6));
+
+    @include tablet {
+      max-width: 350px;
+      font-size: 38px;
+      font-weight: 700;
+      line-height: 42px;
+      letter-spacing: 0em;
+    }
+  }
+
+  .specialText {
+    @include textSpecial;
+    margin-bottom: 8px;
+    text-align: center;
+    text-shadow: 0px 0px 10px rgba(0, 0, 0, 0.6);
+
+    @include tablet {
+      max-width: 350px;
+      font-size: 24px;
+      font-weight: 400;
+      line-height: 26px;
+      letter-spacing: 0em;
+    }
+  }
+
+  .link {
+    @include link;
+    text-align: center;
+    margin-bottom: 173px;
+    text-shadow: 0px 0px 10px rgba(0, 0, 0, 0.6);
+
+    &:hover {
+      cursor: pointer;
+    }
+
+    @include tablet {
+      margin-bottom: 83px;
+    }
+  }
+
+  button {
+    margin-bottom: 8px;
+
+    @include mobile {
+      font-size: 24px;
+    }
+  }
+
+  .text {
+    @include text;
+    margin-bottom: 312px;
+    text-shadow: 0px 0px 10px rgba(0, 0, 0, 0.6);
+
+    @include tablet {
+      margin-bottom: 148px;
+    }
+
+    @include mobile {
+      margin-bottom: 284px;
+    }
+  }
+}

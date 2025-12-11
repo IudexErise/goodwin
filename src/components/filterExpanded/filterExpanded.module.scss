@@ -1,0 +1,97 @@
+@use '../../app/variables' as *;
+@use '../../app/mixins' as *;
+
+@import '../../app/utils';
+
+.containerExpanded {
+  padding: 24px;
+  border-radius: 20px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.headline {
+  @include textBold;
+  color: black;
+  align-self: flex-start;
+  border-bottom: 1px solid gray;
+  padding-bottom: 8px;
+  width: calc(100% - 15px);
+
+  &__radio {
+    @include textBold;
+    color: black;
+    align-self: flex-start;
+    border-bottom: 1px solid gray;
+    padding-bottom: 8px;
+    width: 100%
+  }
+}
+
+.line {
+  width: 284px;
+  height: 1px;
+  background: linear-gradient(180deg, #0E0924 0%, #263865 100%);
+}
+
+.checkboxes {
+  height: 244px;
+  width: 348px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+
+  p {
+    color: black;
+  }
+
+  .headline {
+    margin-right: 15px;
+  }
+
+  &::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: rgba(131, 131, 131, 1);
+    border-radius: 10px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: linear-gradient(0deg, #FA731A, #FA731A),
+      radial-gradient(50% 50% at 50% 50%, rgba(250, 254, 38, 0.1) 0%, rgba(27, 3, 174, 0.1) 100%);
+    border-radius: 10px;
+  }
+}
+
+.radio {
+  display: flex;
+  flex-direction: column;
+  width: 284px;
+  gap: 10px;
+}
+
+.buttonCheckbox {
+  max-width: 372px;
+  height: 48px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  @include textBold;
+  border-radius: 20px;
+}
+
+.buttonRadio {
+  max-width: 284px;
+  height: 48px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  @include textBold;
+  border-radius: 20px;
+}

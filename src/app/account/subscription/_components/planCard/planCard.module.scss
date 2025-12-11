@@ -1,0 +1,209 @@
+@use '/src/app/variables' as *;
+@use '/src/app/mixins' as *;
+
+@import '/src/app/utils';
+
+.dealContainer {
+  position: relative;
+
+  &::after {
+    position: absolute;
+    top: 1px;
+    bottom: 1px;
+    left: 1px;
+    right: 1px;
+    background: linear-gradient(180deg, #CB4609 0%, #CEC78D 100%);
+    content: '';
+    z-index: -1;
+    border-radius: 40px;
+    transition: all 0.4s;
+  }
+
+
+  &:hover::after {
+    top: -4px;
+    bottom: -4px;
+    left: -4px;
+    right: -4px;
+
+    @include mobile {
+      top: 1px;
+      bottom: 1px;
+      left: 1px;
+      right: 1px;
+    }
+  }
+}
+
+.container {
+  width: 456px;
+  height: 675px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  border-radius: 40px;
+  overflow: hidden;
+
+  @include mobile {
+    width: 350px;
+    height: 304px;
+    border-radius: 20px;
+    padding: 10px;
+  }
+}
+
+.image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transition: transform .4s;
+
+  &:hover {
+    transform: scale(1.08);
+  }
+
+  @include mobile {
+    display: none;
+  }
+
+  &__mobile {
+    display: none;
+
+    @include mobile {
+      position: absolute;
+      top: 0;
+      left: 0;
+      display: block;
+      width: 350px;
+      height: 304px;
+    }
+  }
+}
+
+.deal {
+  position: absolute;
+  top: 150px;
+  right: -8px;
+  z-index: 2;
+
+  @include mobile {
+    display: none;
+  }
+
+  &__mobile {
+    display: none;
+
+    @include mobile {
+      display: block;
+      position: absolute;
+      top: 60px;
+      right: -4.5px;
+      z-index: 2;
+    }
+  }
+}
+
+.dealAmount {
+  position: absolute;
+  top: 162px;
+  right: 28px;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 42px;
+  z-index: 2;
+
+  @include mobile {
+    top: 67px;
+    right: 9.5px;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 26px;
+  }
+}
+
+.headline {
+  @include textSpecialBold;
+  text-align: center;
+  text-shadow: 0px 0px 10px rgba(0, 0, 0, 0.6);
+  z-index: 2;
+}
+
+.currency {
+  margin-top: 219px;
+  z-index: 2;
+  width: 60px;
+  height: 60px;
+
+  @include mobile {
+    margin-top: 50px;
+    width: 48px;
+    height: 48px;
+  }
+}
+
+.text {
+  @include textBold;
+  margin-bottom: 16px;
+  text-shadow: 0px 0px 10px rgba(0, 0, 0, 1);
+  z-index: 2;
+
+  @include mobile {
+    margin-bottom: 12px;
+  }
+}
+
+.subtext {
+  @include notice;
+  text-align: center;
+  text-shadow: 0px 0px 10px rgba(0, 0, 0, 1);
+  margin-bottom: 16px;
+  z-index: 2;
+
+  @include mobile {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 18px;
+    margin-bottom: 12px;
+  }
+}
+
+.button {
+  width: 100%;
+  height: 97px;
+  padding: 0 40px;
+  border-radius: 40px;
+  border: none;
+  @include textBold;
+  background: $orangeAccent;
+  z-index: 2;
+
+  & del {
+    text-decoration-thickness: 2px;
+  }
+
+  @include mobile {
+    height: 48px;
+    border-radius: 20px;
+    padding: 15px;
+  }
+}
+
+.endDate {
+  width: 100%;
+  height: 97px;
+  padding: 32.5px 0px;
+  border-radius: 40px;
+  @include textBold;
+  background: $white;
+  z-index: 2;
+  color: $black;
+  text-align: center;
+
+  @include mobile {
+    height: 48px;
+    border-radius: 20px;
+    padding: 15px;
+  }
+}

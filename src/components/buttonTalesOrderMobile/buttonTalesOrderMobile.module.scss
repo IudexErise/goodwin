@@ -1,0 +1,70 @@
+@use '../../app/variables' as *;
+@use '../../app/mixins' as *;
+@import '../../app/utils';
+
+.wrapper {
+  width: 100vw;
+  height: 100vh;
+  position: fixed;
+  display: flex;
+  top: 0;
+  left: 0;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+  background-color: rgb(208, 207, 254, 0.23);
+}
+
+.container {
+  width: 390px;
+  height: 267px;
+  border-radius: 40px 40px 0 0;
+  background: rgba(10, 15, 39, 0.80);
+  box-shadow: 0px 4px 10px 0px rgba(27, 27, 27, 0.25);
+  backdrop-filter: blur(4.5px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 20px 40px;
+
+  h2 {
+    @include textSpecialBold;
+    background-image: $orangeGradient;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+  }
+}
+
+.buttonClose {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  background: url('../../../public/close.svg');
+  width: 36px;
+  height: 36px;
+  border: none;
+}
+
+.radios {
+  align-self: flex-start;
+}
+
+.button {
+  border-radius: 20px;
+  background: $orangeAccent;
+  @include textBold;
+  padding: 8px 40px;
+  height: 48px !important;
+
+  @include mobile {
+    width: 100%;
+  }
+}
+
+.showModal {
+  border: none;
+  background: transparent;
+}

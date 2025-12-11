@@ -1,0 +1,148 @@
+@use '/src/app/variables' as *;
+@use '/src/app/mixins' as *;
+@use '/src/app/functions' as *;
+
+@import '/src/app/utils';
+
+.taleItem {
+  border-bottom: 1px rgb(131, 131, 131) solid;
+
+  &:nth-of-type(9) {
+    border-bottom: 0px;
+  }
+
+  @include mobile {
+    &:nth-of-type(10) {
+      border-bottom: 0px;
+    }
+  }
+}
+
+.taleCard {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 40px 0 50px;
+
+  &:hover {
+    background: linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0) 0%,
+      rgba(255, 255, 255, 0.05) 22.5%,
+      rgba(255, 255, 255, 0.05) 81.77%,
+      rgba(255, 255, 255, 0) 100%
+    );
+    cursor: pointer;
+  }
+
+  @include mobile {
+    display: none;
+  }
+
+  &__mobile {
+    display: none;
+
+    @include mobile {
+      display: flex;
+      padding: 24px 0 10px;
+      flex-direction: column;
+      gap: 10px;
+    }
+  }
+}
+
+.info {
+  display: flex;
+  gap: 40px;
+}
+
+.headline {
+  @include textBold;
+  max-width: 332px;
+  width: 100%;
+
+  @include mobile {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 18px;
+  }
+}
+
+.synopsis {
+  color: $white;
+
+  @include mobile {
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 14px;
+  }
+}
+
+.text {
+  @include notice;
+  max-width: 704px;
+  width: 100%;
+}
+
+.date {
+  @include notice;
+  max-width: 208px;
+  width: 100%;
+
+  @include mobile {
+    color: rgba(131, 131, 131, 1);
+  }
+}
+
+.button {
+  width: 64px;
+  height: 48px;
+  border-radius: 16px;
+  background: linear-gradient(0deg, #fa731a, #fa731a),
+    radial-gradient(
+      50% 50% at 50% 50%,
+      rgba(250, 254, 38, 0.1) 0%,
+      rgba(27, 3, 174, 0.1) 100%
+    );
+  border: none;
+  margin-bottom: 11px;
+
+  &:hover {
+    box-shadow: 0px 0px 20px 0px rgba(235, 46, 21, 0.9) inset;
+  }
+
+  &:focus {
+    border: 2px solid rgba(255, 255, 255, 1);
+  }
+
+  &:active {
+    background: white;
+    box-shadow: none;
+
+    svg {
+      color: $childModeBlue;
+      stroke: white;
+    }
+  }
+
+  svg {
+    color: transparent;
+    stroke: white;
+  }
+}
+
+.tags {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+
+  @include mobile {
+    gap: 6px;
+  }
+}
+
+.headlineDate {
+  display: flex;
+  gap: 22px;
+  justify-content: space-between;
+}

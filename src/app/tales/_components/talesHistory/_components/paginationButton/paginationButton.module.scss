@@ -1,0 +1,61 @@
+@use '/src/app/variables' as *;
+@use '/src/app/mixins' as *;
+
+@import '/src/app/utils';
+
+%button {
+  width: 64px;
+  height: 48px;
+  border-radius: 16px;
+  border: none;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32px;
+  color: $white;
+
+  @include mobile {
+    width: 40px;
+    height: 30px;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 18px;
+
+    svg {
+      width: 7px;
+      height: 12px;
+    }
+  }
+}
+
+.button {
+  @extend %button;
+  background: linear-gradient(0deg, #fa731a, #fa731a),
+    radial-gradient(
+      50% 50% at 50% 50%,
+      rgba(250, 254, 38, 0.1) 0%,
+      rgba(27, 3, 174, 0.1) 100%
+    );
+
+  &:hover {
+    box-shadow: 0px 0px 20px 0px rgba(235, 46, 21, 0.9) inset;
+  }
+
+  &:active {
+    border: 2px solid rgba(255, 255, 255, 1);
+  }
+
+  &:disabled {
+    cursor: default;
+    background: gray;
+
+    &:hover {
+      box-shadow: none;
+    }
+  }
+}
+
+.buttonActive {
+  @extend %button;
+  background: $blueAccent;
+}

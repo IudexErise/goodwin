@@ -1,0 +1,38 @@
+@use '/src/app/variables' as *;
+@use '/src/app/mixins' as *;
+
+@import '/src/app/utils';
+
+.button {
+  border: none;
+  & svg {
+    width: Clamp(17px, 12vw, 23px);
+    height: Clamp(17px, 12vw, 23px);
+    fill: white;
+  }
+}
+
+.modal {
+  max-width: 1032px;
+  width: 100%;
+  gap: 16px;
+
+  & p {
+    & br {
+      display: none;
+    }
+  }
+  h2 {
+    margin-top: 91px;
+    @include mobile {
+      margin-top: 8px;
+    }
+  }
+
+  & button {
+    margin-bottom: 90px;
+    @include mobile {
+      margin-bottom: 0;
+    }
+  }
+}

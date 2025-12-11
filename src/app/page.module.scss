@@ -1,0 +1,75 @@
+@use '/src/app/mixins' as *;
+
+@import '/src/app/utils';
+
+.background {
+  position: relative;
+  z-index: 2;
+  background-image: url('/mainFooterImage.png');
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position-x: 50%;
+  background-position-y: bottom, center;
+
+  @include mobile {
+    background-image: url('/mainFooterImageMobile.png');
+    background-position-y: bottom, center;
+  }
+}
+
+.video__cover {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  object-fit: cover;
+  height: auto;
+  z-index: -2;
+
+  @include mobile {
+    display: none;
+  }
+
+  &__mobile {
+    display: none;
+
+    @include mobile {
+      display: block;
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      object-fit: cover;
+      height: auto;
+      z-index: -2;
+    }
+  }
+}
+
+.video__kids {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: -3;
+  object-fit: cover;
+  clip-path: inset(5px 5px);
+
+  @include mobile {
+    display: none;
+  }
+
+  &__mobile {
+    display: none;
+
+    @include mobile {
+      display: block;
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: -3;
+      object-fit: cover;
+    }
+  }
+}

@@ -1,0 +1,27 @@
+@use '/src/app/variables' as *;
+@use '/src/app/mixins' as *;
+
+@import '/src/app/utils';
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: auto;
+  z-index: 10;
+  position: relative;
+  padding: 0;
+}
+
+.textContainer {
+  margin-top: -1px;
+  padding: 16px;
+  background-color: rgba(131, 131, 131);
+  border-radius: 16px;
+  @include notice;
+  text-align: center;
+
+  @include mobile {
+    padding: 12px 14px;
+  }
+}

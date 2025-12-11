@@ -1,0 +1,13 @@
+@use '/src/app/variables' as *;
+@use '/src/app/mixins' as *;
+@use '/src/app/functions' as *;
+
+@import '/src/app/utils';
+
+.speech {
+  @include mobile {
+    width: 100%;
+    height: 48px;
+    padding: rem(16);
+  }
+}

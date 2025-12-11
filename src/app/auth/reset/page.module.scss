@@ -1,0 +1,73 @@
+@use '../../../app/variables' as *;
+@use '../../../app/mixins' as *;
+
+@import '../../../app/utils';
+
+.background {
+  position: relative;
+  z-index: 2;
+}
+
+.content {
+  width: 496px;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  margin: 20px auto 180px;
+
+  @include mobile {
+    margin: 42px auto 284px;
+    gap: 28px;
+    width: 100%;
+    max-width: 350px;
+  }
+}
+
+.title {
+  @include h2;
+  text-align: center;
+
+  @include mobile {
+    margin-bottom: 12px;
+  }
+}
+
+.image {
+  width: 100%;
+  height: auto;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+.input {
+  input {
+    text-align: center;
+  }
+
+  input::placeholder {
+    text-align: center;
+  }
+}
+
+.text {
+  @include text;
+  text-align: center;
+}
+
+.link {
+  @include link;
+  text-align: center;
+}
+
+.error {
+  margin-top: -20px;
+  max-width: 390px;
+
+  @include mobile {
+    width: 210px;
+  }
+}

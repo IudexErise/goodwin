@@ -1,0 +1,70 @@
+@use '/src/app/variables' as *;
+@use '/src/app/mixins' as *;
+
+@import '/src/app/utils';
+
+@keyframes rotateStars {
+  0% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(90deg);
+  }
+  50% {
+    transform: rotate(180deg);
+  }
+  75% {
+    transform: rotate(90deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+.background {
+  z-index: 1;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 230px;
+
+  h1 {
+    @include h1;
+    max-width: 950px;
+    text-align: center;
+    margin: 20px 0 80px;
+
+    @include tablet {
+      max-width: 350px;
+      font-size: 38px;
+      font-weight: 700;
+      line-height: 42px;
+      letter-spacing: 0em;
+      margin: 114px 0 60px;
+    }
+  }
+}
+
+.text {
+  @include textSpecial;
+  text-align: center;
+
+  @include tablet {
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 26px;
+    letter-spacing: 0em;
+  }
+}
+
+.loader {
+  display: flex;
+  margin: 36px 0;
+  gap: 16px;
+
+  img {
+    animation: rotateStars 4s normal linear infinite;
+  }
+}

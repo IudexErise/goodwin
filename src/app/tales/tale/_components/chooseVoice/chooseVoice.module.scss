@@ -1,0 +1,126 @@
+@use '/src/app/variables' as *;
+@use '/src/app/mixins' as *;
+@use '/src/app/functions' as *;
+
+@import '/src/app/utils';
+
+@keyframes rotateStars {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  25% {
+    transform: rotate(90deg);
+  }
+
+  50% {
+    transform: rotate(180deg);
+  }
+
+  75% {
+    transform: rotate(90deg);
+  }
+
+  100% {
+    transform: rotate(0deg);
+  }
+}
+.loading {
+  animation: rotateStars 2s normal linear infinite;
+}
+.chooseVoice {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  column-gap: 20px;
+  height: 48px;
+  margin: 32px auto 20px;
+  @include mobile {
+    max-width: 450px;
+    column-gap: 16px;
+    margin: 16px auto;
+  }
+
+  &__select {
+    @include text;
+    display: flex;
+    color: $white;
+    border-radius: 20px;
+    align-items: center;
+    justify-content: space-between;
+    border: 2px solid $white;
+    width: 339px;
+    height: 100%;
+    font-size: rem(20);
+    @include mobile {
+      width: 100%;
+    }
+  }
+
+  &__button {
+    background: transparent;
+    &_choose {
+      border: none;
+      width: 57px;
+      height: 100%;
+    }
+    &_play {
+      display: flex;
+      align-items: center;
+      justify-self: center;
+      border: 2px solid $white;
+      border-radius: 20px;
+      padding: 8px 33px;
+      @include mobile {
+        padding: 8px 26px;
+      }
+      &:hover {
+        background: rgba(255, 255, 255, 0.2);
+      }
+      & img {
+        width: 28px;
+        height: 28px;
+      }
+    }
+  }
+}
+.centered {
+  justify-content: center;
+}
+.left {
+  border-radius: 20px 0 0 20px;
+  &:hover {
+    background: linear-gradient(
+        0deg,
+        rgba(255, 255, 255, 0.1),
+        rgba(255, 255, 255, 0.1)
+      ),
+      linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0.4) 0%,
+        rgba(255, 255, 255, 0) 100%
+      );
+  }
+}
+.disable {
+  border: 2px solid rgba(255, 255, 255, 1);
+}
+
+.hidden {
+  display: none;
+}
+.right {
+  border-radius: 0 20px 20px 0;
+  &:hover {
+    background: linear-gradient(
+        0deg,
+        rgba(255, 255, 255, 0.1),
+        rgba(255, 255, 255, 0.1)
+      ),
+      linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0.4) 0%,
+        rgba(255, 255, 255, 0) 100%
+      );
+  }
+}

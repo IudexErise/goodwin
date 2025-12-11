@@ -1,0 +1,42 @@
+@use '/src/app/variables' as *;
+@use '/src/app/mixins' as *;
+@use '/src/app/functions' as *;
+@import '/src/app/utils';
+
+.form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-top: 87px;
+  @include mobile {
+    margin-top: 20px;
+  }
+  &__title {
+    @include h2;
+    font-size: rem(36);
+    @include mobile {
+      margin-bottom: 26px;
+      font-size: rem(24);
+    }
+  }
+
+  &__button {
+    width: 336px;
+    height: 48px;
+    font-size: 24px;
+    padding: 8px 40px;
+    margin-top: 36px;
+  }
+  & p {
+    @include text;
+    font-size: rem(24);
+    @include mobile {
+      font-size: rem(16);
+    }
+  }
+}
+
+.error {
+  margin-top: 10px;
+}

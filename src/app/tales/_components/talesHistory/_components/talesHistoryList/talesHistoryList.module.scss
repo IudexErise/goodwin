@@ -1,0 +1,6 @@
+@use '/src/app/variables' as *;
+@use '/src/app/mixins' as *;
+
+.text {
+  color: $white;
+}

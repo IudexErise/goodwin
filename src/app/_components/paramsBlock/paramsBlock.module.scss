@@ -1,0 +1,43 @@
+@use '/src/app/variables' as *;
+@use '/src/app/mixins' as *;
+
+@import '/src/app/utils';
+
+.bullet {
+  fill: #fff;
+  align-self: center;
+
+  &:hover {
+    cursor: pointer;
+  }
+}
+
+.bullet_active {
+  fill: #FA731A;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+}
+
+.params {
+  @include section;
+
+  &__title {
+    @include h2;
+    @include mainPageH2;
+    
+    margin-bottom: 36px;
+
+    @include mobile {
+      margin-bottom: 16px;
+    }
+  }
+
+  &__slide {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+}

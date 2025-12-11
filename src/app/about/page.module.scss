@@ -1,0 +1,473 @@
+@use '/src/app/variables' as *;
+@use '/src/app/mixins' as *;
+
+@import '/src/app/utils';
+
+.background {
+  background: url('/aboutBG1.png'), url('/aboutBG2.png'), url('/aboutBG3.png');
+  background-position: center 511px, center 1807px, center bottom;
+  background-size: contain, contain, contain;
+  background-repeat: no-repeat;
+  position: relative;
+  z-index: 2;
+
+  @include mobile {
+    background: url('/aboutBG1mobile.png'), url('/aboutBG2mobile.png'),
+      url('/aboutBG3mobile.png');
+    background-position: center 728px, center 3202px, center bottom;
+    background-size: contain, contain, contain;
+    background-repeat: no-repeat;
+  }
+}
+
+.main {
+  max-width: 1488px;
+  display: flex;
+  margin: 8px auto 240px;
+  flex-direction: column;
+  padding: 0 20px;
+
+  @include mobile {
+    margin: 42px 20px 240px;
+    align-items: center;
+  }
+}
+
+.about {
+  display: flex;
+  gap: 40px;
+  position: relative;
+  margin-bottom: 168px;
+
+  @include mobile {
+    margin-bottom: 60px;
+    justify-content: center;
+  }
+
+  &__textSection {
+    max-width: 704px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    @include netbook {
+      max-width: 50vw;
+    }
+
+    @include mobile {
+      max-width: 100%;
+    }
+  }
+
+  &__headline {
+    @include h2;
+
+    @include mobile {
+      text-align: center;
+    }
+  }
+
+  &__line {
+    width: 332px;
+    border: 1px solid white;
+
+    &:first-of-type {
+      @include mobile {
+        display: none;
+      }
+    }
+
+    &:last-of-type {
+      align-self: flex-end;
+
+      @include mobile {
+        align-self: center;
+      }
+    }
+
+    @include mobile {
+      align-self: center;
+      width: 110px;
+    }
+  }
+
+  &__lineMobile {
+    display: none;
+
+    @include mobile {
+      display: block;
+      width: 110px;
+      border: 1px solid white;
+      align-self: center;
+    }
+  }
+
+  &__quote {
+    display: flex;
+    gap: 20px;
+
+    @include mobile {
+      align-self: center;
+    }
+  }
+
+  &__quotes {
+    @include mobile {
+      width: 32px;
+      height: 23px;
+    }
+  }
+
+  &__hello {
+    @include textSpecialBold;
+
+    @include mobile {
+      margin-bottom: 240px;
+      width: 200px;
+    }
+  }
+
+  &__text {
+    @include text;
+
+    @include mobile {
+      text-align: center;
+    }
+  }
+
+  &__textBold {
+    @include textBold;
+  }
+
+  &__image {
+    display: none;
+
+    @include mobile {
+      display: block;
+      position: absolute;
+      max-width: 390px;
+      max-height: 441px;
+      z-index: -1;
+    }
+  }
+}
+
+.skills {
+  display: flex;
+  flex-direction: column;
+  gap: 44px;
+  margin-bottom: 200px;
+
+  @include mobile {
+    margin-bottom: 60px;
+    gap: 16px;
+  }
+
+  &__headline {
+    font-style: normal;
+    font-weight: 700;
+    font-size: Clamp(32px, 3.5vw, 48px);
+    line-height: 1.2;
+    color: $white;
+
+    @include mobile {
+      text-align: center;
+    }
+  }
+
+  &__cards {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+
+    @include mobile {
+      gap: 16px;
+    }
+  }
+}
+
+.technologies {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 40px;
+  margin-bottom: 200px;
+
+  @include mobile {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-bottom: 60px;
+  }
+
+  &__textSection {
+    max-width: 703px;
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+
+    @include mobile {
+      gap: 24px;
+      text-align: center;
+    }
+  }
+
+  &__text {
+    @include textSpecialBold;
+
+    &__highlighted {
+      background: $orangeGradient;
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  }
+
+  &__textUnder {
+    @include textBold;
+
+    @include mobile {
+      display: none;
+    }
+  }
+
+  &__textUnderMobile {
+    @include notice;
+    display: none;
+    text-align: center;
+
+    @include mobile {
+      display: block;
+    }
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  &__item {
+    display: flex;
+    gap: 24px;
+
+    @include mobile {
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+
+    &__name {
+      @include textSpecial;
+
+      @include mobile {
+        text-align: center;
+      }
+    }
+  }
+}
+
+.contacts {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 200px;
+
+  @include mobile {
+    margin-bottom: 60px;
+  }
+
+  &__letter {
+    display: flex;
+    z-index: 1;
+    margin-bottom: -35px;
+    margin-left: 15px;
+
+    @include mobile {
+      align-self: center;
+      margin-bottom: -25px;
+      margin-left: 0;
+    }
+  }
+
+  &__text {
+    @include textSpecial;
+    display: flex;
+    z-index: 2;
+    margin-bottom: 28px;
+
+    @include mobile {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+  }
+
+  &__links {
+    display: flex;
+    gap: 28px;
+
+    @include mobile {
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    &__item {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      padding: 20px 24px;
+      background-color: rgba(255, 255, 255, 0.2);
+      border-radius: 20px;
+
+      @include mobile {
+        padding: 10px 20px;
+        width: 100%;
+        justify-content: space-between;
+      }
+
+      &:focus {
+        border: 2px solid rgba(255, 255, 255, 1);
+      }
+
+      &:active {
+        &:hover {
+          background: $childModeBlue;
+          border: none;
+        }
+      }
+
+      &:hover {
+        background: $orangeAccent;
+      }
+
+      &__icon {
+        width: 36px;
+        height: 36px;
+      }
+
+      &__name {
+        @include textBold;
+        text-align: center;
+      }
+    }
+  }
+}
+
+.message {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+
+  @include mobile {
+    gap: 20px;
+  }
+
+  &__line {
+    width: 580px;
+    border: 1px solid white;
+    background-color: white;
+
+    &:last-of-type {
+      align-self: flex-end;
+
+      @include mobile {
+        align-self: center;
+      }
+    }
+
+    @include mobile {
+      width: 110px;
+      align-self: center;
+    }
+  }
+
+  &__quote {
+    display: flex;
+    gap: 70px;
+  }
+
+  &__quotes {
+    @include mobile {
+      display: none;
+    }
+  }
+
+  &__quotesMobile {
+    display: none;
+
+    @include mobile {
+      display: block;
+      align-self: center;
+    }
+  }
+
+  &__text {
+    @include textSpecialItalic;
+    max-width: 1250px;
+
+    @include mobile {
+      text-align: center;
+    }
+  }
+
+  &__signature {
+    @include textSpecialBold;
+    background: linear-gradient(180deg, #cb4609 0%, #cec78d 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    align-self: flex-end;
+
+    @include mobile {
+      align-self: center;
+    }
+  }
+}
+
+%animationSizes {
+  width: 528px;
+  height: 600px;
+
+  @include notebook {
+    height: 500px;
+    width: 440px;
+  }
+
+  @include tablet {
+    height: 400px;
+    width: 352px;
+  }
+
+  @include mobile {
+    max-width: 392px;
+    max-height: 425px;
+  }
+}
+
+.video {
+  position: relative;
+  @extend %animationSizes;
+
+  @include mobile {
+    position: absolute;
+    top: 0;
+    z-index: -5;
+  }
+
+  &__cover {
+    position: absolute;
+    top: 0;
+    left: 0;
+    @extend %animationSizes;
+    z-index: 2;
+  }
+
+  &__animation {
+    position: absolute;
+    top: 0;
+    left: 0;
+    object-fit: contain;
+    clip-path: inset(5px 5px);
+    @extend %animationSizes;
+  }
+}

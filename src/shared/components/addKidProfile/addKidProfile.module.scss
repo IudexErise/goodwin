@@ -1,0 +1,118 @@
+@use '/src/app/variables' as *;
+@use '/src/app/mixins' as *;
+
+@import '/src/app/utils';
+
+.profiles {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  &::-webkit-scrollbar {
+    margin-left: 65px;
+    width: 8px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, .4);
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: #FA731A;
+    border-radius: 10px;
+  }
+}
+
+
+.profile {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  :not(:last-child) {
+    margin-bottom: 24px;
+  }
+
+  input::-webkit-outer-spin-button,
+  input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+
+  input[type=number] {
+    appearance: textfield;
+    -moz-appearance: textfield;
+  }
+
+  &__title {
+    @include textBold;
+    font-size: Clamp(16px, 2.5vw, 24px);
+    color: #FA731A;
+    border: none;
+    padding: 8px 16px;
+  }
+
+  &_remove {
+    background: transparent;
+    width: 32px;
+    height: 32px;
+    opacity: 1;
+    border: none;
+
+    &:disabled {
+      opacity: 0;
+    }
+  }
+
+  &__input {
+    background: transparent;
+    outline: none;
+    border: none;
+    border-bottom: 3px solid #fff;
+    padding-bottom: 16px;
+    @include text;
+
+    &_name {
+      width: 280px;
+    }
+
+    &_age {
+      width: 93px;
+      text-align: center;
+    }
+  }
+
+  &__label {
+    @include text;
+
+  }
+
+  &__add {
+    background: transparent;
+    @include text;
+    border: 1px #FA731A solid;
+    padding: 11px 12px;
+    margin-top: 32px;
+    border-radius: 16px;
+
+    & img {
+      margin-right: 8px;
+    }
+  }
+
+  &:disabled {
+    opacity: .5;
+  }
+}
+
+.current {
+  .profile__title {
+    color: #fff;
+    border: 1px solid #fff;
+    border-radius: 16px;
+  }
+}

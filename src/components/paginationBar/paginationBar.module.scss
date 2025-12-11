@@ -1,0 +1,11 @@
+@use '../../app/variables' as *;
+@use '../../app/mixins' as *;
+
+@import '../../app/utils';
+
+.pagination {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+}

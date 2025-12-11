@@ -1,0 +1,21 @@
+@use '../../app/variables' as *;
+@use '../../app/mixins' as *;
+
+@import '../../app/utils';
+
+.tagContainer {
+  display: flex;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 16px;
+  border: 1px $orange solid;
+}
+
+.tag {
+  @include notice;
+  color: $orange;
+}
+
+.value {
+  @include notice;
+}

@@ -1,0 +1,40 @@
+@use '/src/app/variables' as *;
+@use '/src/app/mixins' as *;
+@use '/src/app/functions' as *;
+
+@import '/src/app/utils';
+
+.button {
+  width: 64px;
+  height: 48px;
+  border-radius: 16px;
+  background: linear-gradient(0deg, #FA731A, #FA731A),
+    radial-gradient(50% 50% at 50% 50%, rgba(250, 254, 38, 0.1) 0%, rgba(27, 3, 174, 0.1) 100%);
+  border: none;
+  margin-bottom: 11px;
+
+  &:hover {
+    box-shadow: 0px 0px 20px 0px rgba(235, 46, 21, 0.9) inset;
+  }
+
+  &:focus {
+    border: 2px solid rgba(255, 255, 255, 1);
+  }
+
+  &:active {
+    background: white;
+    box-shadow: none;
+
+    svg path {
+      stroke: $childModeBlue;
+    }
+  }
+
+  svg {
+    color: transparent;
+
+    path {
+      stroke: white;
+    }
+  }
+}

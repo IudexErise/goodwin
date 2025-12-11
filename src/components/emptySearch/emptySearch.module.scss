@@ -1,0 +1,22 @@
+@use '../../app/variables' as *;
+@use '../../app/mixins' as *;
+@import '../../app/utils';
+
+.containerEmpty {
+  position: relative;
+  height: 624px;
+}
+
+.text {
+  @include notice;
+}
+
+.image {
+  position: absolute;
+  left: 270px;
+  top: 0;
+  width: 907px;
+  height: 678px;
+  z-index: -1;
+}
+

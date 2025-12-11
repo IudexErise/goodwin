@@ -1,0 +1,150 @@
+@use './variables' as *;
+
+@mixin desktop {
+  @media all and (max-width: 1920px) {
+    @content;
+  }
+}
+
+@mixin notebook {
+  @media all and (max-width: 1488px) {
+    @content;
+  }
+}
+
+@mixin netbook {
+  @media all and (max-width: 1270px) {
+    @content;
+  }
+}
+
+@mixin tablet {
+  @media all and (max-width: 1063px) {
+    @content;
+  }
+}
+
+@mixin mobile {
+  @media all and (max-width: 807px) {
+    @content;
+  }
+}
+
+%headline {
+  font-style: normal;
+  font-weight: 700;
+  background: $orangeGradient;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@mixin h1 {
+  @extend %headline;
+  font-size: Clamp(30px, 8vw, 100px);
+  line-height: 100px;
+  @include mobile {
+    line-height: 1.11;
+  }
+}
+
+@mixin section {
+  padding-top: 80px;
+  @include mobile {
+    padding-top: 60px;
+  }
+}
+
+@mixin h2 {
+  @extend %headline;
+  font-size: Clamp(32px, 3.5vw, 48px);
+  line-height: 1.2;
+}
+
+@mixin mainPageH2 {
+  @include mobile {
+    text-align: center;
+  }
+}
+
+%textSpecial {
+  color: $white;
+  font-size: Clamp(24px, 2.5vw, 36px);
+  line-height: 1.2;
+  letter-spacing: 0em;
+}
+
+@mixin textSpecial {
+  @extend %textSpecial;
+  font-weight: 400;
+}
+
+@mixin textSpecialBold {
+  @extend %textSpecial;
+  font-weight: 700;
+}
+
+@mixin textSpecialItalic {
+  @extend %textSpecial;
+  font-weight: 600;
+  font-style: italic;
+}
+
+%text {
+  color: $white;
+  font-size: Clamp(16px, 1.5vw, 24px);
+  line-height: 1.3;
+
+  @include tablet {
+    line-height: 1.1;
+  }
+}
+
+@mixin text {
+  @extend %text;
+  font-weight: 400;
+}
+
+@mixin textBold {
+  @extend %text;
+  font-style: normal;
+  font-weight: 700;
+}
+
+@mixin link {
+  @extend %text;
+  cursor: pointer;
+  font-style: normal;
+  font-weight: 400;
+  text-decoration: underline;
+  &:hover {
+    transition: all 0.2s linear;
+    color: #fa731a;
+  }
+}
+
+@mixin notice {
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px;
+  color: $white;
+}
+
+@mixin beta {
+  width: 56px;
+  height: 30px;
+  font-size: 24px;
+  line-height: 30px;
+  text-align: center;
+  color: $white;
+  background: #fa731a;
+  border-radius: 4px;
+
+  @include tablet {
+    font-size: 20px;
+    line-height: 25px;
+    width: 46px;
+    height: 25px;
+  }
+}

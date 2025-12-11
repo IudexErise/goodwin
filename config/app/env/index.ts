@@ -1,0 +1,11 @@
+export const APP_URL = String(process.env['NEXT_PUBLIC_APP_URL'] ?? '');
+export const NODE_ENV = String(process.env['NODE_ENV'] ?? '');
+export const ENVIRONMENT = String(process.env['NEXT_PUBLIC_ENVIRONMENT'] ?? 'develop');
+export const GOOGLE_CLIENT_ID = String(process.env.GOOGLE_CLIENT_ID ?? '');
+export const GOOGLE_CLIENT_SECRET = String(process.env.GOOGLE_CLIENT_SECRET ?? '');
+export const YANDEX_CLIENT_ID = String(process.env.YANDEX_CLIENT_ID ?? '');
+export const YANDEX_CLIENT_SECRET = String(process.env.YANDEX_CLIENT_SECRET ?? '');
+export const MAILRU_CLIENT_ID = String(process.env.MAILRU_CLIENT_ID ?? '');
+export const MAILRU_CLIENT_SECRET = String(process.env.MAILRU_CLIENT_SECRET ?? '');
+export const VK_CLIENT_ID = String(process.env.VK_CLIENT_ID ?? '');
+export const VK_CLIENT_SECRET = String(process.env.VK_CLIENT_SECRET ?? '');

@@ -1,0 +1,53 @@
+@use '/src/app/variables' as *;
+@use '/src/app/mixins' as *;
+
+@import '/src/app/utils';
+
+.radios {
+  align-self: flex-start;
+  @include mobile {
+    align-self: center;
+  }
+}
+
+.button {
+  border-radius: 20px;
+  background: $orangeAccent;
+  @include textBold;
+  padding: 8px 40px;
+  height: 48px !important;
+
+  @include mobile {
+    width: 100%;
+  }
+}
+
+.showModal {
+  border: none;
+  background: transparent;
+}
+
+.modal {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  max-width: 536px;
+  width: 100%;
+  gap: 16px;
+  overflow-y: auto;
+  padding: 20px 20px 40px !important;
+
+  &__title {
+    @include textSpecialBold;
+    background-image: $orangeGradient;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+    margin-top: 154px;
+
+    @include mobile {
+      margin-top: 0;
+    }
+  }
+}

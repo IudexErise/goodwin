@@ -1,0 +1,146 @@
+@use '/src/app/variables' as *;
+@use '/src/app/mixins' as *;
+
+@import '/src/app/utils';
+
+.tales {
+  @include section;
+
+  @include mobile {
+    padding-top: 60px;
+  }
+
+  &__title {
+    @include h2;
+    @include mainPageH2;
+  }
+
+  &__subtitle {
+    @include textSpecialBold;
+  }
+
+  &__swiper {
+    @include mobile {
+      width: 350px;
+      margin: 0 auto;
+    }
+  }
+
+  &__card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 31.5%;
+    background: #fa731a;
+    border-radius: 60px;
+    padding: 40px;
+    height: Clamp(390px, 44vw, 662px);
+
+    & img {
+      width: 100%;
+      height: auto;
+
+      @include mobile {
+        width: 310px;
+        height: 160px;
+      }
+    }
+
+    @include tablet {
+      width: 100%;
+      height: Clamp(390px, 88vw, 662px);
+    }
+
+    @include mobile {
+      width: 350px;
+      height: 390px;
+      padding: 20px;
+      border-radius: 40px;
+      margin: 0 auto;
+    }
+
+    &:hover {
+      box-shadow: 0px 0px 60px 0px rgba(235, 46, 21, 0.9) inset;
+    }
+  }
+
+  &__card:not(:last-of-type) {
+    margin-right: 40px;
+  }
+
+  &__desc {
+    display: block;
+
+    @include tablet {
+      display: none;
+    }
+  }
+
+  &__mob {
+    display: none;
+    border-radius: 28px;
+
+    @include tablet {
+      display: block;
+    }
+  }
+
+  &__text {
+    @include text;
+  }
+
+  &__p {
+    margin: 36px 0 25px;
+
+    @include mobile {
+      margin: 16px 0;
+      text-align: center;
+    }
+  }
+
+  &__age {
+    @include text;
+
+    display: flex;
+    align-items: center;
+  }
+
+  &__age::before {
+    content: url('/public/smile.svg');
+    margin-right: 13px;
+    position: relative;
+    top: 5px;
+  }
+
+  &__link {
+    text-align: center;
+    @include link;
+  }
+
+  &__block {
+    display: block;
+  }
+
+  &__auth {
+    text-align: center;
+  }
+}
+
+.bullet {
+  fill: #fff;
+
+  &:hover {
+    cursor: pointer;
+  }
+}
+
+.bullet_active {
+  fill: #fa731a;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 28px 0;
+}

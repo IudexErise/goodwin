@@ -1,0 +1,32 @@
+@use '../../../app/variables' as *;
+@use '../../../app/mixins' as *;
+
+@import '../../../app/utils';
+
+.checkboxes {
+  gap: 10px;
+}
+
+.oneColumn {
+  display: flex;
+  flex-direction: column;
+
+  @include mobile {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.twoColumns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  @include mobile {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.checkbox {
+  margin-bottom: 10px;
+}

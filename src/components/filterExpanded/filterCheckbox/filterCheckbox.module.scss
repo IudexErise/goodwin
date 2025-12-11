@@ -1,0 +1,51 @@
+@use '../../../app/variables' as *;
+@use '../../../app/mixins' as *;
+
+@import '../../../app/utils';
+
+.checkbox {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  border-bottom: 1px solid rgb(157, 159, 169);
+  padding-bottom: 8px;
+  margin-right: 15px;
+
+  &:hover {
+    cursor: pointer;
+  }
+
+  svg rect {
+    stroke: black;
+  }
+
+  svg path {
+    stroke: black;
+  }
+
+  @include mobile {
+    width: 170px;
+
+    svg path {
+      stroke: white;
+    }
+
+    svg rect {
+      stroke: white;
+    }
+  }
+}
+
+.label {
+  @include text;
+  color: black;
+
+  &:hover {
+    cursor: pointer;
+  }
+
+  @include mobile {
+    color: white;
+    max-height: 36px;
+  }
+}

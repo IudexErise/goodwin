@@ -1,0 +1,115 @@
+@use '/src/app/variables' as *;
+@use '/src/app/mixins' as *;
+
+@import '/src/app/utils';
+
+.main {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 160px;
+
+  @media all and (max-width: 1400px) {
+    margin-bottom: 100px;
+  }
+
+  @media all and (max-width: 1300px) {
+    margin-bottom: 50px;
+  }
+
+  @media all and (max-width: 1200px) {
+    margin-bottom: 0px;
+  }
+
+  @media all and (max-width: 1000px) {
+    margin-bottom: -50px;
+  }
+
+  @include mobile {
+    margin-bottom: 60px;
+  }
+
+  h1 {
+    @include h1;
+    font-size: 74px;
+    font-weight: 700;
+    line-height: 70px;
+    text-align: center;
+    z-index: 1;
+
+   @include notebook {
+      font-size: 64px;
+      line-height: 60px;
+    }
+
+    @media all and (max-width: 1400px) {
+      font-size: 54px;
+      line-height: 40px;
+    }
+
+    @include netbook {
+      font-size: 44px;
+      line-height: 40px;
+    }
+
+    @media all and (max-width: 1150px) {
+      font-size: 34px;
+      line-height: 30px;
+    }
+
+    @include mobile {
+      font-size: 38px;
+      line-height: 42px;
+      margin-top: 42px;
+    }
+  }
+
+  p {
+    @include textSpecial;
+    width: 700px;
+    margin-bottom: 28px;
+    margin-top: 276px;
+    text-align: center;
+    z-index: 1;
+    text-shadow: 0px 0px 10px rgba(0, 0, 0, 0.6);
+
+    @media all and (max-width: 807px) {
+      width: 350px;
+      margin-top: 492px;
+      margin-bottom: 16px;
+      text-align: center;
+    }
+
+    @media all and (max-width: 549px) {
+      width: 350px;
+      margin-top: 294px;
+      margin-bottom: 16px;
+      text-align: center;
+    }
+  }
+}
+
+.wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 1;
+
+  @include mobile {
+    max-width: 350px;
+    width: 100%;
+    padding: 0 20px;
+  }
+
+  p {
+    @include text;
+    margin-top: 16px;
+    text-align: center;
+    text-shadow: 0px 0px 10px rgba(0, 0, 0, 0.6);
+
+    @include mobile {
+      margin-bottom: unset;
+    }
+  }
+}

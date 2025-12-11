@@ -1,0 +1,112 @@
+@use '/src/app/variables' as *;
+@use '/src/app/mixins' as *;
+@use '/src/app/functions' as *;
+
+@import '/src/app/utils';
+
+%button {
+  border-radius: 20px;
+  background: $orangeAccent;
+  @include textBold;
+  padding: 8px 40px;
+  height: 48px !important;
+
+  @include mobile {
+    width: 100%;
+  }
+}
+
+.modal {
+  &__title {
+    @include textSpecialBold;
+    font-size: rem(36);
+    margin-bottom: 16px;
+    background-image: $orangeGradient;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+
+    @include mobile {
+      font-size: rem(24);
+      margin-top: 36px;
+    }
+  }
+
+  &__button {
+    padding: 8px 44px;
+    border-radius: 20px;
+    justify-content: center;
+    height: 48px;
+    font-size: 24px;
+
+    &:disabled {
+      background: $grey;
+    }
+
+    @include mobile {
+      width: 100%;
+      padding: 8px 0;
+    }
+  }
+  &__error {
+    margin-top: -20px;
+  }
+
+  &__text {
+    @include text;
+    text-align: center;
+    font-size: rem(24);
+    margin-bottom: 12px;
+
+    @include mobile {
+      margin-bottom: 5px;
+      font-size: rem(16);
+    }
+    & br {
+      @include mobile {
+        display: none;
+      }
+    }
+    &_bold {
+      font-weight: 700;
+    }
+  }
+
+  &__input {
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 32px;
+    @include mobile {
+      margin-bottom: 74px;
+    }
+
+    input {
+      width: 456px;
+      text-align: center;
+
+      @include mobile {
+        width: calc(100vw - 80px);
+      }
+
+      &::placeholder {
+        text-align: center;
+      }
+    }
+
+    input::-webkit-outer-spin-button,
+    input::-webkit-inner-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+
+    input[type='number'] {
+      appearance: textfield;
+      -moz-appearance: textfield;
+    }
+
+    button {
+      margin-left: -32px;
+    }
+  }
+}
