@@ -1,20 +1,20 @@
-'use client';
+"use client";
 
-import { useContext, useState } from 'react';
-import Link from 'next/link';
-import Image from 'next/image';
-import { useRouter, usePathname } from 'next/navigation';
+import { useContext, useState } from "react";
+import Link from "next/link";
+import Image from "next/image";
+import { useRouter, usePathname } from "next/navigation";
 
-import logo from '@public/Logo.svg';
+import logo from "../../../../public/Logo.svg";
 
-import { AccountContext } from '@/contexts/account/context';
-import { AvatarContext, AvatarContextProvider } from '@/contexts/avatar';
+import { AccountContext } from "@/contexts/account/context";
+import { AvatarContext, AvatarContextProvider } from "@/contexts/avatar";
 
-import { AppwriteImage } from '@/shared/components/AppwriteImage/AppwriteImage';
+import { AppwriteImage } from "@/shared/components/AppwriteImage/AppwriteImage";
 
-import ErrorMessage from '../errorMessage/errorMessage';
+import ErrorMessage from "../errorMessage/errorMessage";
 
-import styles from './header.module.scss';
+import styles from "./header.module.scss";
 
 type HeaderProps = {
   hideContext?: boolean;
@@ -71,12 +71,12 @@ function HeaderContents() {
           <span className={styles.beta}>Beta</span>
         </Link>
 
-        <nav className={` ${styles.nav} ${isOpen ? styles.nav_active : ''}`}>
+        <nav className={` ${styles.nav} ${isOpen ? styles.nav_active : ""}`}>
           <ul className={styles.list}>
             <li className={`${styles.item_main}`}>
               <Link
                 href="/"
-                className={pathname === '/' ? styles.linkCurrent : styles.link}
+                className={pathname === "/" ? styles.linkCurrent : styles.link}
               >
                 Главная
               </Link>
@@ -86,7 +86,7 @@ function HeaderContents() {
               <Link
                 href="/about"
                 className={
-                  pathname === '/about' ? styles.linkCurrent : styles.link
+                  pathname === "/about" ? styles.linkCurrent : styles.link
                 }
               >
                 О проекте
@@ -99,7 +99,7 @@ function HeaderContents() {
                   <Link
                     href="/tales"
                     className={
-                      pathname === '/tales' ? styles.linkCurrent : styles.link
+                      pathname === "/tales" ? styles.linkCurrent : styles.link
                     }
                   >
                     Сказки
@@ -109,7 +109,7 @@ function HeaderContents() {
                   <Link
                     href="/account"
                     className={
-                      pathname === '/account' ? styles.linkCurrent : styles.link
+                      pathname === "/account" ? styles.linkCurrent : styles.link
                     }
                   >
                     Аккаунт
@@ -133,10 +133,10 @@ function HeaderContents() {
                   <Link
                     href="/auth"
                     className={
-                      pathname === '/auth' ||
-                      pathname === '/auth/reset' ||
-                      pathname === '/auth/signup' ||
-                      pathname === '/auth/recover'
+                      pathname === "/auth" ||
+                      pathname === "/auth/reset" ||
+                      pathname === "/auth/signup" ||
+                      pathname === "/auth/recover"
                         ? styles.link_auth_current
                         : styles.link_auth
                     }
@@ -149,7 +149,7 @@ function HeaderContents() {
           </ul>
         </nav>
         <button
-          className={`${styles.burger} ${isOpen ? styles.open : ''}`}
+          className={`${styles.burger} ${isOpen ? styles.open : ""}`}
           onClick={handleClick}
         >
           <span></span>
@@ -158,7 +158,7 @@ function HeaderContents() {
         </button>
       </header>
       <div
-        className={`${styles.overlap} ${isOpen ? styles.overlap_active : ''}`}
+        className={`${styles.overlap} ${isOpen ? styles.overlap_active : ""}`}
       ></div>
     </>
   );
@@ -170,7 +170,7 @@ function Avatar() {
   const { avatar } = useContext(AvatarContext)!;
 
   return (
-    <div className={styles.avatar} onClick={() => router.push('/account')}>
+    <div className={styles.avatar} onClick={() => router.push("/account")}>
       {avatar === null ? (
         <div className={styles.avatar} />
       ) : (

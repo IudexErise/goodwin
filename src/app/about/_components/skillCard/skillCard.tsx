@@ -1,8 +1,8 @@
-'use client';
+"use client";
 
-import { AppwriteImage } from '@/shared/components/AppwriteImage/AppwriteImage';
+import { AppwriteImage } from "@/shared/components/AppwriteImage/AppwriteImage";
 
-import styles from './skillCard.module.scss';
+import styles from "./skillCard.module.scss";
 
 interface SkillCardProps {
   skillNumber: string;
@@ -14,18 +14,18 @@ interface SkillCardProps {
 export default function SkillCard(props: SkillCardProps) {
   const { skillNumber, headline, splitInTwo, description } = props;
 
-  let headlinePart1 = headline.split(' ')[0];
+  let headlinePart1 = headline.split(" ")[0];
   let headlinePart2 = headline.substring(headlinePart1.length + 1);
 
   return (
     <div className={styles.container}>
-      <AppwriteImage
+      {/*      <AppwriteImage
         name={`skill${skillNumber}`}
         alt=""
         width={444}
         height={330}
         className={styles.image}
-      />
+      /> */}
       {splitInTwo ? (
         <>
           <div className={styles.headline}>{headlinePart1}</div>

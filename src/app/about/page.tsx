@@ -1,20 +1,20 @@
-'use client';
+"use client";
 
-import Image from 'next/image';
-import Link from 'next/link';
+import Image from "next/image";
+import Link from "next/link";
 
-import Header from '@/shared/components/header/header';
-import Footer from '@/shared/components/footer/footer';
-import { AppwriteImage } from '@/shared/components/AppwriteImage/AppwriteImage';
+import Header from "@/shared/components/header/header";
+import Footer from "@/shared/components/footer/footer";
+import { AppwriteImage } from "@/shared/components/AppwriteImage/AppwriteImage";
 
-import letter from '@public/letter.svg';
-import stars from '@public/BG.png';
-import starsMob from '@public/BG-MOB.png';
-import videoCover from '@public/aboutVideoCover.png';
+import letter from "@public/letter.svg";
+import stars from "@public/BG.png";
+import starsMob from "@public/BG-MOB.png";
+import videoCover from "@public/aboutVideoCover.png";
 
-import SkillCard from './_components/skillCard/skillCard';
+import SkillCard from "./_components/skillCard/skillCard";
 
-import styles from './page.module.scss';
+import styles from "./page.module.scss";
 
 export default function About() {
   return (
@@ -37,37 +37,37 @@ export default function About() {
               <h2 className={styles.about__headline}>О проекте</h2>
               <div className={styles.about__line} />
               <div className={styles.about__quote}>
-                <AppwriteImage
+                {/*                <AppwriteImage
                   width={54}
                   height={38}
                   alt=""
                   name="quotes"
                   className={styles.about__quotes}
-                />
+                /> */}
                 <p className={styles.about__hello}>Привет, друзья!</p>
               </div>
               <div className={styles.about__lineMobile} />
               <p className={styles.about__text}>На связи команда «Гудвина»!</p>
               <p className={styles.about__text}>
                 На протяжении долгого времени мы трудились и продолжаем
-                трудиться над созданием{' '}
+                трудиться над созданием{" "}
                 <span className={styles.about__textBold}>
                   уникального сервиса
                 </span>
-                , который станет спутником наших юных пользователей в мир{' '}
-                <span className={styles.about__textBold}>развития</span> и{' '}
+                , который станет спутником наших юных пользователей в мир{" "}
+                <span className={styles.about__textBold}>развития</span> и{" "}
                 <span className={styles.about__textBold}>воображения</span>!
               </p>
               <p className={styles.about__text}>
-                «Гудвин» создан для детей{' '}
-                <span className={styles.about__textBold}>школьного</span> и{' '}
-                <span className={styles.about__textBold}>дошкольного</span>{' '}
+                «Гудвин» создан для детей{" "}
+                <span className={styles.about__textBold}>школьного</span> и{" "}
+                <span className={styles.about__textBold}>дошкольного</span>{" "}
                 возрастов, начиная с 4 лет. Он работает при помощи нейросетей и
                 является полезным инструментом для развития различных навыков у
                 детей.
               </p>
               <p className={styles.about__text}>
-                С «Гудвином» ребенок может развиваться{' '}
+                С «Гудвином» ребенок может развиваться{" "}
                 <span className={styles.about__textBold}>самостоятельно</span>,
                 а у взрослых будет больше свободного времени на себя.
               </p>
@@ -144,8 +144,8 @@ export default function About() {
               <p className={styles.technologies__text}>
                 В проекте используется контент, –
                 <span className={styles.technologies__text__highlighted}>
-                  {' '}
-                  Текст, Изображения, Аудио{' '}
+                  {" "}
+                  Текст, Изображения, Аудио{" "}
                 </span>
                 – сгенерированный при помощи следующих сервисов и продуктов*:
               </p>
@@ -156,23 +156,23 @@ export default function About() {
             </div>
             <div className={styles.technologies__list}>
               <div className={styles.technologies__item}>
-                <AppwriteImage name="gpt" width={60} height={60} alt="" />
+                {/*                 <AppwriteImage name="gpt" width={60} height={60} alt="" /> */}
                 <p className={styles.technologies__item__name}>
                   OpenAI’s ChatGPT и Text-to-speech
                 </p>
               </div>
               <div className={styles.technologies__item}>
-                <AppwriteImage name="fusion" width={60} height={60} alt="" />
+                {/*                 <AppwriteImage name="fusion" width={60} height={60} alt="" /> */}
                 <p className={styles.technologies__item__name}>
                   FusionBrain.AI (Kandinsky)
                 </p>
               </div>
               <div className={styles.technologies__item}>
-                <AppwriteImage name="leonardo" width={60} height={60} alt="" />
+                {/*                 <AppwriteImage name="leonardo" width={60} height={60} alt="" /> */}
                 <p className={styles.technologies__item__name}>Leonardo.AI</p>
               </div>
               <div className={styles.technologies__item}>
-                <AppwriteImage name="icmd" width={60} height={60} alt="" />
+                {/*                 <AppwriteImage name="icmd" width={60} height={60} alt="" /> */}
                 <p className={styles.technologies__item__name}>
                   Image Creator from Microsoft Designer
                 </p>
@@ -202,71 +202,71 @@ export default function About() {
                 href="mailto:admin@goodwin-tales.com"
                 className={styles.contacts__links__item}
               >
-                <AppwriteImage
+                {/*                 <AppwriteImage
                   width={48}
                   height={48}
                   alt=""
                   name="mail"
                   className={styles.contacts__links__item__icon}
-                />
+                /> */}
                 <span className={styles.contacts__links__item__name}>
                   admin@goodwin-tales.com
                 </span>
-                <AppwriteImage width={18} height={18} alt="" name="link" />
+                {/*                 <AppwriteImage width={18} height={18} alt="" name="link" /> */}
               </Link>
               <Link
                 href="https://t.me/Goodwintales"
                 className={styles.contacts__links__item}
                 target="_blank"
               >
-                <AppwriteImage
+                {/*                 <AppwriteImage
                   width={48}
                   height={48}
                   alt=""
                   name="tg"
                   className={styles.contacts__links__item__icon}
-                />
+                /> */}
                 <span className={styles.contacts__links__item__name}>
                   Телеграм
                 </span>
-                <AppwriteImage width={18} height={18} alt="" name="link" />
+                {/*                 <AppwriteImage width={18} height={18} alt="" name="link" /> */}
               </Link>
               <Link
                 href="https://vk.com/goodwin_skazki"
                 target="_blank"
                 className={styles.contacts__links__item}
               >
-                <AppwriteImage
+                {/*                 <AppwriteImage
                   width={48}
                   height={48}
                   alt=""
                   name="vk"
                   className={styles.contacts__links__item__icon}
-                />
+                /> */}
                 <span className={styles.contacts__links__item__name}>
                   Вконтакте
                 </span>
-                <AppwriteImage width={18} height={18} alt="" name="link" />
+                {/*                 <AppwriteImage width={18} height={18} alt="" name="link" /> */}
               </Link>
             </div>
           </div>
           <div className={styles.message}>
-            <AppwriteImage
+            {/*             <AppwriteImage
               width={32}
               height={23}
               alt=""
               name="quotes"
               className={styles.message__quotesMobile}
-            />
+            /> */}
             <div className={styles.message__line} />
             <div className={styles.message__quote}>
-              <AppwriteImage
+              {/*               <AppwriteImage
                 width={54}
                 height={38}
                 alt=""
                 name="quotes"
                 className={styles.message__quotes}
-              />
+              /> */}
               <p className={styles.message__text}>
                 Мы благодарны каждому из вас за то, что вы с нами! Надеемся, что
                 «Гудвин» станет для вас спутником в мир безграничного волшебства

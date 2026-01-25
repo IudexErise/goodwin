@@ -1,20 +1,20 @@
-'use client';
+"use client";
 
-import React, { useContext, useState } from 'react';
-import Link from 'next/link';
-import Image from 'next/image';
+import React, { useContext, useState } from "react";
+import Link from "next/link";
+import Image from "next/image";
 
-import logo from '@public/Logo.svg';
-import vk from '@public/vk.svg';
-import telegram from '@public/telegram.svg';
-import pwaLogo from '@public/PWA-Logo.png';
+import logo from "../../../../public/Logo.svg";
+import vk from "../../../../public/vk.svg";
+import telegram from "../../../../public/telegram.svg";
+import pwaLogo from "../../../../public/PWA-Logo.png";
 
-import { AccountContext } from '@/contexts/account/context';
+import { AccountContext } from "@/contexts/account/context";
 
-import PwaWindow from '../pwaWindow/pwaWindow';
-import ErrorMessage from '../errorMessage/errorMessage';
+import PwaWindow from "../pwaWindow/pwaWindow";
+import ErrorMessage from "../errorMessage/errorMessage";
 
-import styles from './footer.module.scss';
+import styles from "./footer.module.scss";
 
 export default function Footer() {
   const [showModal, setShowModal] = useState(false);

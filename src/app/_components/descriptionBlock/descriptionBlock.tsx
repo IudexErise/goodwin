@@ -1,10 +1,10 @@
-'use client';
+"use client";
 
-import React from 'react';
+import React from "react";
 
-import { AppwriteImage } from '@/shared/components/AppwriteImage/AppwriteImage';
+import { AppwriteImage } from "@/shared/components/AppwriteImage/AppwriteImage";
 
-import s from './descriptionBlock.module.scss';
+import s from "./descriptionBlock.module.scss";
 
 export default function DescriptionBlock() {
   return (
@@ -16,7 +16,7 @@ export default function DescriptionBlock() {
         </p>
         <div className={s.description__cards}>
           <div className={`${s.description__card} ${s.card_hover}`}>
-            <AppwriteImage
+            {/*             <AppwriteImage
               name="hero"
               className={s.description__card_desc}
               alt="вини пух"
@@ -29,7 +29,7 @@ export default function DescriptionBlock() {
               alt="вини пух"
               width={204}
               height={204}
-            />
+            /> */}
             <div>
               <h3 className={s.description__subtitle}>Герои</h3>
               <p className={`${s.description__text}`}>
@@ -41,7 +41,7 @@ export default function DescriptionBlock() {
             </div>
           </div>
           <div className={`${s.description__card} ${s.card_hover}`}>
-            <AppwriteImage
+            {/*             <AppwriteImage
               name="age"
               className={s.description__card_desc}
               alt="девочка и мальчик в лесу"
@@ -54,7 +54,7 @@ export default function DescriptionBlock() {
               alt="девочка и мальчик в лесу"
               width={204}
               height={204}
-            />
+            /> */}
             <div>
               <h3 className={s.description__subtitle}>Имя</h3>
               <p className={`${s.description__text}`}>
@@ -65,7 +65,7 @@ export default function DescriptionBlock() {
             </div>
           </div>
           <div className={`${s.description__card} ${s.card_hover}`}>
-            <AppwriteImage
+            {/*            <AppwriteImage
               name="plot"
               className={s.description__card_desc}
               alt="чаша с зельем"
@@ -78,7 +78,7 @@ export default function DescriptionBlock() {
               alt="чаша с зельем"
               width={204}
               height={204}
-            />
+            /> */}
             <div>
               <h3 className={s.description__subtitle}>Сюжет</h3>
               <p className={`${s.description__text}`}>
@@ -90,7 +90,7 @@ export default function DescriptionBlock() {
           <div
             className={`${s.description__card} ${s.description__card_disable}`}
           >
-            <AppwriteImage
+            {/*             <AppwriteImage
               name="time"
               className={s.description__card_desc}
               alt="часы"
@@ -103,7 +103,7 @@ export default function DescriptionBlock() {
               alt="часы"
               width={204}
               height={204}
-            />
+            /> */}
 
             <div>
               <h3 className={s.description__subtitle}>Другие опции</h3>

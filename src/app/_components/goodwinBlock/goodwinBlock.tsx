@@ -1,11 +1,11 @@
-import React from 'react';
-import Image from 'next/image';
+import React from "react";
+import Image from "next/image";
 
-import star from '@public/whiteStar.svg';
+import star from "@public/whiteStar.svg";
 
-import { AppwriteImage } from '@/shared/components/AppwriteImage/AppwriteImage';
+import { AppwriteImage } from "@/shared/components/AppwriteImage/AppwriteImage";
 
-import s from './goodwinBlock.module.scss';
+import s from "./goodwinBlock.module.scss";
 
 export default async function GoodwinBlock() {
   return (
@@ -13,7 +13,7 @@ export default async function GoodwinBlock() {
       <div className={`${s.goodwin__content} ${s.container}`}>
         <h2 className={`${s.goodwin__title}`}>Кто такой Гудвин?</h2>
         <p className={s.goodwin__text}>
-          Знаком ли вам волшебник Изумрудного города{' '}
+          Знаком ли вам волшебник Изумрудного города{" "}
           <span className={`${s.goodwin__text_bold}`}>Гудвин</span>? Тот самый,
           к <br />
           которому шли Элли с Тотошкой, чтобы исполнить заветные желания <br />
@@ -40,7 +40,7 @@ export default async function GoodwinBlock() {
             alt="звездочка"
           />
 
-          <AppwriteImage
+          {/*     <AppwriteImage
             name="book"
             className={s.goodwin__book}
             alt="магическая книга"
@@ -83,13 +83,13 @@ export default async function GoodwinBlock() {
             alt="магический шар"
             width={204}
             height={204}
-          />
+          /> */}
         </div>
         <p className={s.goodwin__text}>
-          Вместе с вами{' '}
+          Вместе с вами{" "}
           <span className={`${s.goodwin__text_bold}`}>Гудвин</span> готов
           учиться и совершенствоваться в мире <br />
-          нейросетей. Наслаждайтесь чтением и прослушиванием сказок, созданных{' '}
+          нейросетей. Наслаждайтесь чтением и прослушиванием сказок, созданных{" "}
           <br />
           по вашим предпочтениям с помощью магии современных технологий! <br />
         </p>

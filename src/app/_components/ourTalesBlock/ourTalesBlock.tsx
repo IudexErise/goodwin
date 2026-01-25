@@ -1,24 +1,24 @@
-'use client';
+"use client";
 
-import Link from 'next/link';
-import React, { useContext, useEffect, useState } from 'react';
+import Link from "next/link";
+import React, { useContext, useEffect, useState } from "react";
 
-import 'swiper/scss';
-import { Swiper, SwiperSlide } from 'swiper/react';
+import "swiper/scss";
+import { Swiper, SwiperSlide } from "swiper/react";
 import {
   Pagination,
   EffectFade,
   Autoplay,
   Keyboard,
   Navigation,
-} from 'swiper/modules';
+} from "swiper/modules";
 
-import { AppwriteImage } from '@/shared/components/AppwriteImage/AppwriteImage';
-import { AccountContext } from '@/contexts/account/context';
+import { AppwriteImage } from "@/shared/components/AppwriteImage/AppwriteImage";
+import { AccountContext } from "@/contexts/account/context";
 
-import { OUR_TALES_LIST } from './_lib/constants';
+import { OUR_TALES_LIST } from "./_lib/constants";
 
-import s from './ourTalesBlock.module.scss';
+import s from "./ourTalesBlock.module.scss";
 
 export default function OurTalesBlock() {
   const [activeStep, setActiveStep] = useState(0);
@@ -80,7 +80,7 @@ export default function OurTalesBlock() {
               if (windowWidth < 807 && index >= 3) return null;
               return (
                 <SwiperSlide key={tale.id} className={s.tales__card}>
-                  <AppwriteImage
+                  {/*                   <AppwriteImage
                     name={tale.src.desc}
                     className={s.tales__desc}
                     alt="персонаж сказки"
@@ -93,7 +93,7 @@ export default function OurTalesBlock() {
                     alt="персонаж сказки"
                     width={204}
                     height={204}
-                  />
+                  /> */}
 
                   <h3 className={`${s.tales__subtitle}`}>{tale.title}</h3>
 
