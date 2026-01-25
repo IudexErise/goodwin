@@ -5,8 +5,6 @@ import Link from "next/link";
 import Image from "next/image";
 import { useRouter, usePathname } from "next/navigation";
 
-import logo from "../../../../public/Logo.svg";
-
 import { AccountContext } from "@/contexts/account/context";
 import { AvatarContext, AvatarContextProvider } from "@/contexts/avatar";
 
@@ -62,7 +60,7 @@ function HeaderContents() {
       <header className={`${styles.header} ${styles.container}`}>
         <Link className={styles.header__logo} href="/">
           <Image
-            src={logo}
+            src="/Logo.svg"
             alt=""
             priority={true}
             onClick={() => setIsAuth(!isAuth)}
