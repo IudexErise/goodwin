@@ -1,14 +1,17 @@
-import { useEffect, useState } from 'react';
-import { createPortal } from 'react-dom';
+"use client";
+
+import { ReactNode, useEffect, useState } from "react";
+import { createPortal } from "react-dom";
 
 type PortalProps = {
-  children: any; //React.ReactNode;
-  show?: boolean;
-  onClose?: () => void;
+  children: ReactNode;
   selector?: string;
 };
 
-const Portal = ({ children, selector = '#portal' }: PortalProps) => {
+export default function Portal({
+  children,
+  selector = "#portal",
+}: PortalProps) {
   const [mounted, setMounted] = useState(false);
   const [element, setElement] = useState<Element | null>(null);
 
@@ -18,6 +21,7 @@ const Portal = ({ children, selector = '#portal' }: PortalProps) => {
     setMounted(true);
   }, [selector]);
 
-  return mounted && element ? createPortal(children, element) : null;
-};
-export default Portal;
+  if (!mounted || !element) return null;
+
+  return createPortal(children, element);
+}

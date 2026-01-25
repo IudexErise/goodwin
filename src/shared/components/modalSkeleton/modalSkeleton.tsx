@@ -1,13 +1,13 @@
-'use client';
-import React, { ReactElement, useState, useEffect } from 'react';
+"use client";
+import { React, useState, useEffect } from "react";
 
-import Portal from '../portal/portal';
+import Portal from "../portal/portal";
 
-import styles from './modalSkeleton.module.scss';
+import styles from "./modalSkeleton.module.scss";
 
 type ModalProps = {
   isOpen: boolean;
-  children: ReactElement;
+  children: React.ReactNode;
   // title: string;
   onClose: () => void;
   className: string;
@@ -46,13 +46,13 @@ ModalProps) {
     <Portal>
       <>
         <div
-          className={`${styles.overlap} ${isOpen ? styles.overlap_open : ''}`}
+          className={`${styles.overlap} ${isOpen ? styles.overlap_open : ""}`}
         ></div>
         <div
           className={`${styles.modal}  ${
-            visible ? styles.modal_open : ''
+            visible ? styles.modal_open : ""
           } ${className}`}
-          style={{ bottom: visible ? openBottomPosition : '-100%' }}
+          style={{ bottom: visible ? openBottomPosition : "-100%" }}
         >
           <button className={styles.modal__close} onClick={handleClose}>
             <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
