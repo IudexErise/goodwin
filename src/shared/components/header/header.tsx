@@ -67,6 +67,8 @@ function HeaderContents() {
             priority={true}
             onClick={() => setIsAuth(!isAuth)}
             className={styles.header__img}
+            width="213"
+            height="71"
           />
           <span className={styles.beta}>Beta</span>
         </Link>
@@ -115,7 +117,7 @@ function HeaderContents() {
                     Аккаунт
                   </Link>
                 </li>
-                <Avatar />
+                {/*                 <Avatar /> */}
               </>
             )}
             {!session && (

@@ -4,11 +4,6 @@ import React, { useContext, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 
-import logo from "../../../../public/Logo.svg";
-import vk from "../../../../public/vk.svg";
-import telegram from "../../../../public/telegram.svg";
-import pwaLogo from "../../../../public/PWA-Logo.png";
-
 import { AccountContext } from "@/contexts/account/context";
 
 import PwaWindow from "../pwaWindow/pwaWindow";
@@ -29,7 +24,13 @@ export default function Footer() {
       <div className={`${styles.container}`}>
         <div className={styles.footer__header}>
           <Link href="/" className={styles.footer__logo}>
-            <Image src={logo} alt="" priority={true} />
+            <Image
+              src="/Logo.svg"
+              alt=""
+              priority={true}
+              width="213"
+              height="71"
+            />
             <span className={styles.beta}>Beta</span>
           </Link>
         </div>
@@ -45,7 +46,7 @@ export default function Footer() {
             >
               Инструкция
             </div>
-            <Image src={pwaLogo} alt="pwa logo" />
+            <Image src="/PWA-Logo.png" alt="pwa logo" width="94" height="34" />
           </div>
           <nav className={`${styles.footer__nav}`}>
             <ul>
@@ -127,14 +128,19 @@ export default function Footer() {
               target="_blank"
               className={`${styles.frame} ${styles.footer__socialmedia}`}
             >
-              <Image src={telegram} alt="telegram logo"></Image>
+              <Image
+                src="/telegram.svg"
+                alt="telegram logo"
+                width="50"
+                height="50"
+              ></Image>
             </Link>
             <Link
               href="https://vk.com/goodwin_skazki"
               target="_blank"
               className={`${styles.frame} ${styles.footer__socialmedia}`}
             >
-              <Image src={vk} alt="vk logo"></Image>
+              <Image src="/vk.svg" alt="vk logo" width="50" height="50" />
             </Link>
             <div
               className={`${styles.footer__restriction} ${styles.frame} ${styles.frame_mob}`}

@@ -28,16 +28,22 @@ export default async function GoodwinBlock() {
             className={`${s.goodwin__star} ${s.goodwin__star_top}`}
             src={star}
             alt="звездочка"
+            width="34"
+            height="34"
           />
           <Image
             className={`${s.goodwin__star} ${s.goodwin__star_right}`}
             src={star}
             alt="звездочка"
+            width="34"
+            height="34"
           />
           <Image
             className={`${s.goodwin__star} ${s.goodwin__star_bottom}`}
             src={star}
             alt="звездочка"
+            width="34"
+            height="34"
           />
 
           {/*     <AppwriteImage
