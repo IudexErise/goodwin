@@ -1,6 +1,7 @@
 "use client";
 
 import { AppwriteImage } from "@/shared/components/AppwriteImage/AppwriteImage";
+import Image from "next/image";
 
 import styles from "./skillCard.module.scss";
 
@@ -19,13 +20,13 @@ export default function SkillCard(props: SkillCardProps) {
 
   return (
     <div className={styles.container}>
-      {/*      <AppwriteImage
-        name={`skill${skillNumber}`}
+      <Image
+        src="https://fra.cloud.appwrite.io/v1/storage/buckets/697755ed000e9dafb3c5/files/69776371000c9d6b0155/view?project=69775586003a91cac182&mode=admin"
         alt=""
         width={444}
         height={330}
         className={styles.image}
-      /> */}
+      />
       {splitInTwo ? (
         <>
           <div className={styles.headline}>{headlinePart1}</div>

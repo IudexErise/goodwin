@@ -4,7 +4,7 @@ const path = require('path')
 
 const nextConfig = {
   images: {
-    domains: ['api.goodwin-tales.com', '531309.selcdn.ru'],
+    domains: ['api.goodwin-tales.com', '531309.selcdn.ru', 'fra.cloud.appwrite.io'],
   },
   sassOptions: {
     includePaths: [path.join(__dirname, 'styles')],

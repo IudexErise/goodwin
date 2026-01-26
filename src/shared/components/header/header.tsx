@@ -60,7 +60,7 @@ function HeaderContents() {
       <header className={`${styles.header} ${styles.container}`}>
         <Link className={styles.header__logo} href="/">
           <Image
-            src="/Logo.svg"
+            src="/logo.svg"
             alt=""
             priority={true}
             onClick={() => setIsAuth(!isAuth)}

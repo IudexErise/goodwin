@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Image from "next/image";
 
 import { AppwriteImage } from "@/shared/components/AppwriteImage/AppwriteImage";
 
@@ -16,6 +17,13 @@ export default function DescriptionBlock() {
         </p>
         <div className={s.description__cards}>
           <div className={`${s.description__card} ${s.card_hover}`}>
+            <Image
+              src="https://fra.cloud.appwrite.io/v1/storage/buckets/697755ed000e9dafb3c5/files/69775bf1003533ec880b/view?project=69775586003a91cac182&mode=admin"
+              className={s.description__card_desc}
+              alt="часы"
+              width={304}
+              height={214}
+            />
             {/*             <AppwriteImage
               name="hero"
               className={s.description__card_desc}
@@ -41,6 +49,13 @@ export default function DescriptionBlock() {
             </div>
           </div>
           <div className={`${s.description__card} ${s.card_hover}`}>
+            <Image
+              src="https://fra.cloud.appwrite.io/v1/storage/buckets/697755ed000e9dafb3c5/files/69775bf1003533ec880b/view?project=69775586003a91cac182&mode=admin"
+              className={s.description__card_desc}
+              alt="часы"
+              width={304}
+              height={214}
+            />
             {/*             <AppwriteImage
               name="age"
               className={s.description__card_desc}
@@ -65,6 +80,13 @@ export default function DescriptionBlock() {
             </div>
           </div>
           <div className={`${s.description__card} ${s.card_hover}`}>
+            <Image
+              src="https://fra.cloud.appwrite.io/v1/storage/buckets/697755ed000e9dafb3c5/files/69775bf1003533ec880b/view?project=69775586003a91cac182&mode=admin"
+              className={s.description__card_desc}
+              alt="часы"
+              width={304}
+              height={214}
+            />
             {/*            <AppwriteImage
               name="plot"
               className={s.description__card_desc}
@@ -90,6 +112,13 @@ export default function DescriptionBlock() {
           <div
             className={`${s.description__card} ${s.description__card_disable}`}
           >
+            <Image
+              src="https://fra.cloud.appwrite.io/v1/storage/buckets/697755ed000e9dafb3c5/files/69775bf1003533ec880b/view?project=69775586003a91cac182&mode=admin"
+              className={s.description__card_desc}
+              alt="часы"
+              width={304}
+              height={214}
+            />
             {/*             <AppwriteImage
               name="time"
               className={s.description__card_desc}

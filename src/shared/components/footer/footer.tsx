@@ -25,7 +25,7 @@ export default function Footer() {
         <div className={styles.footer__header}>
           <Link href="/" className={styles.footer__logo}>
             <Image
-              src="/Logo.svg"
+              src="/ogo.svg"
               alt=""
               priority={true}
               width="213"

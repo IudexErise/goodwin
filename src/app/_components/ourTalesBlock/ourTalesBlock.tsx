@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import React, { useContext, useEffect, useState } from "react";
+import Image from "next/image";
 
 import "swiper/scss";
 import { Swiper, SwiperSlide } from "swiper/react";
@@ -80,13 +81,14 @@ export default function OurTalesBlock() {
               if (windowWidth < 807 && index >= 3) return null;
               return (
                 <SwiperSlide key={tale.id} className={s.tales__card}>
-                  {/*                   <AppwriteImage
-                    name={tale.src.desc}
+                  <Image
+                    src="https://fra.cloud.appwrite.io/v1/storage/buckets/697755ed000e9dafb3c5/files/69775fde00171bd68c1b/view?project=69775586003a91cac182&mode=admin"
                     className={s.tales__desc}
                     alt="персонаж сказки"
                     width={304}
                     height={214}
                   />
+                  {/*                   
                   <AppwriteImage
                     name={tale.src.mob}
                     className={s.tales__mob}

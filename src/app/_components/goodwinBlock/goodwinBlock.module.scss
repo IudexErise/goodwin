@@ -1,7 +1,7 @@
-@use '/src/app/variables' as *;
-@use '/src/app/mixins' as *;
+@use "/src/app/variables" as *;
+@use "/src/app/mixins" as *;
 
-@import '/src/app/utils';
+@import "/src/app/utils";
 
 @keyframes rotation {
   0% {
@@ -14,7 +14,7 @@
 
 @keyframes levitateBook {
   0% {
-    transform:rotate(0deg);
+    transform: rotate(0deg);
   }
   50% {
     transform: rotate(-7deg);
@@ -24,9 +24,9 @@
   }
 }
 
-@keyframes levitateBall{
+@keyframes levitateBall {
   0% {
-    transform:rotate(0deg);
+    transform: rotate(0deg);
   }
   50% {
     transform: rotate(7deg);
@@ -38,7 +38,7 @@
 
 .goodwin {
   @include section;
-  
+
   &__content {
     position: relative;
   }
@@ -67,7 +67,7 @@
     z-index: 1;
     top: 0;
     right: 0;
-    border: 6px solid #FA731A;
+    border: 6px solid #fa731a;
     border-radius: 60px;
     width: 455px;
     height: 414px;
@@ -92,7 +92,7 @@
     animation: rotation 5s normal linear infinite;
     z-index: 4;
     &_top {
-      top:-20px;
+      top: -20px;
       right: 68px;
     }
     &_right {
@@ -101,7 +101,7 @@
     }
     &_bottom {
       left: 120px;
-      bottom:-20px;
+      bottom: -20px;
     }
   }
 
@@ -109,7 +109,7 @@
     width: 100%;
     border-radius: inherit;
     height: auto;
-    bottom: 0;
+    bottom: -9px;
     left: 0;
     right: 0;
     z-index: 3;
@@ -117,7 +117,7 @@
       display: none;
     }
   }
-  
+
   &__book {
     animation: levitateBook 6s infinite linear;
     width: 69.5%;

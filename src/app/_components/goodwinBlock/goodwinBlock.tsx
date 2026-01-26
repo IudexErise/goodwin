@@ -46,13 +46,31 @@ export default async function GoodwinBlock() {
             height="34"
           />
 
-          {/*     <AppwriteImage
-            name="book"
+          <Image
+            src="https://fra.cloud.appwrite.io/v1/storage/buckets/697755ed000e9dafb3c5/files/69775be5000e8bbbd121/view?project=69775586003a91cac182&mode=admin"
             className={s.goodwin__book}
             alt="магическая книга"
             width={304}
             height={214}
           />
+
+          <Image
+            src="https://fra.cloud.appwrite.io/v1/storage/buckets/697755ed000e9dafb3c5/files/69775a2e002bfe1f3a86/view?project=69775586003a91cac182&mode=admin"
+            className={s.goodwin__goodwin}
+            alt="юный Гудвин"
+            width={304}
+            height={214}
+          />
+
+          <Image
+            src="https://fra.cloud.appwrite.io/v1/storage/buckets/697755ed000e9dafb3c5/files/69775bea003d5f4d3655/view?project=69775586003a91cac182&mode=admin"
+            className={s.goodwin__ball}
+            alt="магический шар"
+            width={277}
+            height={317}
+          />
+
+          {/*     
           <AppwriteImage
             name="book-mob"
             className={s.goodwin__bookMob}
@@ -61,13 +79,6 @@ export default async function GoodwinBlock() {
             height={204}
           />
 
-          <AppwriteImage
-            name="goodwin"
-            className={s.goodwin__goodwin}
-            alt="юный Гудвин"
-            width={304}
-            height={214}
-          />
           <AppwriteImage
             name="goodwin-mob"
             className={s.goodwin__goodwinMob}
