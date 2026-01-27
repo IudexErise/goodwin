@@ -53,6 +53,13 @@ export default async function GoodwinBlock() {
             width={304}
             height={214}
           />
+          <Image
+            src="https://fra.cloud.appwrite.io/v1/storage/buckets/697755ed000e9dafb3c5/files/6978bf5d0003be816d2e/view?project=69775586003a91cac182&mode=admin"
+            className={s.goodwin__bookMob}
+            alt="магическая книга"
+            width={204}
+            height={204}
+          />
 
           <Image
             src="https://fra.cloud.appwrite.io/v1/storage/buckets/697755ed000e9dafb3c5/files/69775a2e002bfe1f3a86/view?project=69775586003a91cac182&mode=admin"
@@ -60,6 +67,13 @@ export default async function GoodwinBlock() {
             alt="юный Гудвин"
             width={304}
             height={214}
+          />
+          <Image
+            src="https://fra.cloud.appwrite.io/v1/storage/buckets/697755ed000e9dafb3c5/files/6978bf650005463608dd/view?project=69775586003a91cac182&mode=admin"
+            className={s.goodwin__goodwinMob}
+            alt="юный Гудвин"
+            width={204}
+            height={204}
           />
 
           <Image
@@ -69,38 +83,13 @@ export default async function GoodwinBlock() {
             width={277}
             height={317}
           />
-
-          {/*     
-          <AppwriteImage
-            name="book-mob"
-            className={s.goodwin__bookMob}
-            alt="магическая книга"
-            width={204}
-            height={204}
-          />
-
-          <AppwriteImage
-            name="goodwin-mob"
-            className={s.goodwin__goodwinMob}
-            alt="юный Гудвин"
-            width={204}
-            height={204}
-          />
-
-          <AppwriteImage
-            name="magicBall"
-            className={s.goodwin__ball}
-            alt="магический шар"
-            width={277}
-            height={317}
-          />
-          <AppwriteImage
-            name="magicBall-mob"
+          <Image
+            src="https://fra.cloud.appwrite.io/v1/storage/buckets/697755ed000e9dafb3c5/files/69775bea003d5f4d3655/view?project=69775586003a91cac182&mode=admin"
             className={s.goodwin__ballMob}
             alt="магический шар"
             width={204}
             height={204}
-          /> */}
+          />
         </div>
         <p className={s.goodwin__text}>
           Вместе с вами{" "}

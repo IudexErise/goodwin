@@ -14,7 +14,6 @@ import {
   Navigation,
 } from "swiper/modules";
 
-import { AppwriteImage } from "@/shared/components/AppwriteImage/AppwriteImage";
 import { AccountContext } from "@/contexts/account/context";
 
 import { OUR_TALES_LIST } from "./_lib/constants";
@@ -88,14 +87,13 @@ export default function OurTalesBlock() {
                     width={304}
                     height={214}
                   />
-                  {/*                   
-                  <AppwriteImage
-                    name={tale.src.mob}
+                  <Image
+                    src="https://fra.cloud.appwrite.io/v1/storage/buckets/697755ed000e9dafb3c5/files/6978bf7a00044235f945/view?project=69775586003a91cac182&mode=admin"
                     className={s.tales__mob}
                     alt="персонаж сказки"
                     width={204}
                     height={204}
-                  /> */}
+                  />
 
                   <h3 className={`${s.tales__subtitle}`}>{tale.title}</h3>
 

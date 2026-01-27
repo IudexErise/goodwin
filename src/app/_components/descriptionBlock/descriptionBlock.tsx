@@ -3,8 +3,6 @@
 import React from "react";
 import Image from "next/image";
 
-import { AppwriteImage } from "@/shared/components/AppwriteImage/AppwriteImage";
-
 import s from "./descriptionBlock.module.scss";
 
 export default function DescriptionBlock() {
@@ -24,20 +22,13 @@ export default function DescriptionBlock() {
               width={304}
               height={214}
             />
-            {/*             <AppwriteImage
-              name="hero"
-              className={s.description__card_desc}
-              alt="вини пух"
-              width={304}
-              height={214}
-            />
-            <AppwriteImage
-              name="hero-mob"
+            <Image
+              src="https://fra.cloud.appwrite.io/v1/storage/buckets/697755ed000e9dafb3c5/files/6978c194001fe87cd834/view?project=69775586003a91cac182&mode=admin"
               className={s.description__card_mob}
-              alt="вини пух"
+              alt="часы"
               width={204}
               height={204}
-            /> */}
+            />
             <div>
               <h3 className={s.description__subtitle}>Герои</h3>
               <p className={`${s.description__text}`}>
@@ -56,20 +47,13 @@ export default function DescriptionBlock() {
               width={304}
               height={214}
             />
-            {/*             <AppwriteImage
-              name="age"
-              className={s.description__card_desc}
-              alt="девочка и мальчик в лесу"
-              width={304}
-              height={214}
-            />
-            <AppwriteImage
-              name="age-mob"
+            <Image
+              src="https://fra.cloud.appwrite.io/v1/storage/buckets/697755ed000e9dafb3c5/files/6978c194001fe87cd834/view?project=69775586003a91cac182&mode=admin"
               className={s.description__card_mob}
-              alt="девочка и мальчик в лесу"
+              alt="часы"
               width={204}
               height={204}
-            /> */}
+            />
             <div>
               <h3 className={s.description__subtitle}>Имя</h3>
               <p className={`${s.description__text}`}>
@@ -87,20 +71,13 @@ export default function DescriptionBlock() {
               width={304}
               height={214}
             />
-            {/*            <AppwriteImage
-              name="plot"
-              className={s.description__card_desc}
-              alt="чаша с зельем"
-              width={304}
-              height={214}
-            />
-            <AppwriteImage
-              name="plot-mob"
+            <Image
+              src="https://fra.cloud.appwrite.io/v1/storage/buckets/697755ed000e9dafb3c5/files/6978c194001fe87cd834/view?project=69775586003a91cac182&mode=admin"
               className={s.description__card_mob}
-              alt="чаша с зельем"
+              alt="часы"
               width={204}
               height={204}
-            /> */}
+            />
             <div>
               <h3 className={s.description__subtitle}>Сюжет</h3>
               <p className={`${s.description__text}`}>
@@ -119,21 +96,13 @@ export default function DescriptionBlock() {
               width={304}
               height={214}
             />
-            {/*             <AppwriteImage
-              name="time"
-              className={s.description__card_desc}
-              alt="часы"
-              width={304}
-              height={214}
-            />
-            <AppwriteImage
-              name="time-mob"
+            <Image
+              src="https://fra.cloud.appwrite.io/v1/storage/buckets/697755ed000e9dafb3c5/files/6978c194001fe87cd834/view?project=69775586003a91cac182&mode=admin"
               className={s.description__card_mob}
               alt="часы"
               width={204}
               height={204}
-            /> */}
-
+            />
             <div>
               <h3 className={s.description__subtitle}>Другие опции</h3>
               <p className={`${s.description__text} `}>
