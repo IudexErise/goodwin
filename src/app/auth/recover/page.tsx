@@ -1,25 +1,24 @@
-'use client';
+"use client";
 
-import { useEffect, useState } from 'react';
-import Image from 'next/image';
-import Link from 'next/link';
+import { useEffect, useState } from "react";
+import Image from "next/image";
+import Link from "next/link";
 
-import stars from '@public/BG.png';
-import starsMob from '@public/BG-MOB.png';
+import stars from "@public/BG.png";
+import starsMob from "@public/BG-MOB.png";
 
-import Header from '@/shared/components/header/header';
-import Footer from '@/shared/components/footer/footer';
-import Input from '@/shared/components/input/input';
-import Button from '@/shared/components/button/button';
-import ErrorMessage from '@/shared/components/errorMessage/errorMessage';
-import { AppwriteImage } from '@/shared/components/AppwriteImage/AppwriteImage';
+import Header from "@/shared/components/header/header";
+import Footer from "@/shared/components/footer/footer";
+import Input from "@/shared/components/input/input";
+import Button from "@/shared/components/button/button";
+import ErrorMessage from "@/shared/components/errorMessage/errorMessage";
 
-import styles from './page.module.scss';
+import styles from "./page.module.scss";
 
 export default function Recover() {
   const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
 
-  const [email, setEmail] = useState('');
+  const [email, setEmail] = useState("");
   const [validEmail, setValidEmail] = useState(true);
   const [successfulRecover, setSuccessfulRecover] = useState(false);
 
@@ -55,10 +54,10 @@ export default function Recover() {
         <main className={styles.wrapper}>
           <div className={`${styles.container} ${styles.content}`}>
             <h2 className={styles.title}>
-              {successfulRecover ? 'Письмо отправлено' : 'Забыли пароль?'}
+              {successfulRecover ? "Письмо отправлено" : "Забыли пароль?"}
             </h2>
-            <AppwriteImage
-              name="recover"
+            <Image
+              src="https://fra.cloud.appwrite.io/v1/storage/buckets/697755ed000e9dafb3c5/files/6978c5a7000763366a53/view?project=69775586003a91cac182&mode=admin"
               width={456}
               height={235}
               alt=""

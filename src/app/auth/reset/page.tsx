@@ -1,25 +1,24 @@
-'use client';
+"use client";
 
-import { useEffect, useState } from 'react';
-import Image from 'next/image';
-import Link from 'next/link';
+import { useEffect, useState } from "react";
+import Image from "next/image";
+import Link from "next/link";
 
-import stars from '@public/BG.png';
-import starsMob from '@public/BG-MOB.png';
+import stars from "@public/BG.png";
+import starsMob from "@public/BG-MOB.png";
 
-import { AppwriteImage } from '@/shared/components/AppwriteImage/AppwriteImage';
-import ErrorMessage from '@/shared/components/errorMessage/errorMessage';
-import Header from '@/shared/components/header/header';
-import Footer from '@/shared/components/footer/footer';
-import Input from '@/shared/components/input/input';
-import Button from '@/shared/components/button/button';
+import ErrorMessage from "@/shared/components/errorMessage/errorMessage";
+import Header from "@/shared/components/header/header";
+import Footer from "@/shared/components/footer/footer";
+import Input from "@/shared/components/input/input";
+import Button from "@/shared/components/button/button";
 
-import styles from './page.module.scss';
+import styles from "./page.module.scss";
 
 export default function Reset() {
-  const [password1, setPassword1] = useState('');
-  const [password2, setPassword2] = useState('');
-  const [errorStatus, setErrorStatus] = useState('');
+  const [password1, setPassword1] = useState("");
+  const [password2, setPassword2] = useState("");
+  const [errorStatus, setErrorStatus] = useState("");
   const [successfulReset, setSuccessfulReset] = useState(false);
 
   const regex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d).{8,}$/;
@@ -32,20 +31,20 @@ export default function Reset() {
 
     if (checkPassword1 && checkPassword2) {
       if (password1 === password2) {
-        setErrorStatus('');
+        setErrorStatus("");
         setSuccessfulReset(true);
       } else {
-        setErrorStatus('пароли должны совпадать');
+        setErrorStatus("пароли должны совпадать");
       }
     } else {
       setErrorStatus(
-        'пароль должен содержать: не менее 8 символов, латинские прописные и строчные буквы'
+        "пароль должен содержать: не менее 8 символов, латинские прописные и строчные буквы",
       );
     }
   };
 
   useEffect(() => {
-    setErrorStatus('');
+    setErrorStatus("");
   }, [password1, password2]);
 
   return (
@@ -65,10 +64,10 @@ export default function Reset() {
         <main className={`${styles.wrapper}`}>
           <div className={`${styles.container} ${styles.content}`}>
             <h2 className={styles.title}>
-              {successfulReset ? 'Пароль изменён' : 'Сброс пароля'}
+              {successfulReset ? "Пароль изменён" : "Сброс пароля"}
             </h2>
-            <AppwriteImage
-              name="reset"
+            <Image
+              src="https://fra.cloud.appwrite.io/v1/storage/buckets/697755ed000e9dafb3c5/files/6978c5ae002ac1da94ee/view?project=69775586003a91cac182&mode=admin"
               width={456}
               height={235}
               alt=""
@@ -109,9 +108,9 @@ export default function Reset() {
                   <Button
                     text="Сохранить"
                     type="submit"
-                    disabled={errorStatus !== '' ? true : false}
+                    disabled={errorStatus !== "" ? true : false}
                   />
-                  {errorStatus !== '' && (
+                  {errorStatus !== "" && (
                     <ErrorMessage
                       errorText={errorStatus}
                       className={styles.error}
